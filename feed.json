@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/hourly-market-brief-mx2gsx1i",
+      "url": "https://worldstocknews.online/article/hourly-market-brief-mx2gsx1i",
+      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
+      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-11-29T23:23:01.984Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "^NDX",
+        "NVDA",
+        "BTC-USD"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/hourly-market-brief-mx23lwbv",
       "url": "https://worldstocknews.online/article/hourly-market-brief-mx23lwbv",
       "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
@@ -127,7 +149,7 @@
       "content_text": "Medicare Advantage is starting to lose its all-in-one benefit.",
       "summary": "Medicare Advantage is starting to lose its all-in-one benefit.",
       "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-11-27T19:55:00.000Z",
+      "date_published": "2026-11-29T16:23:01.984Z",
       "tags": [
         "US Markets",
         "^GSPC",
@@ -147,7 +169,7 @@
       "content_text": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
       "summary": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
       "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-11-27T18:53:00.000Z",
+      "date_published": "2026-11-29T15:23:01.984Z",
       "tags": [
         "Tech & AI",
         "NVDA",
@@ -169,7 +191,7 @@
       "content_text": "Also in Weekend Reads: Important tips for Medicare enrollment, how to spot online shopping scams and marital advice from The Moneyist.",
       "summary": "Also in Weekend Reads: Important tips for Medicare enrollment, how to spot online shopping scams and marital advice from The Moneyist.",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-11-27T18:40:00.000Z",
+      "date_published": "2026-11-29T14:23:01.984Z",
       "tags": [
         "US Markets",
         "^GSPC",
@@ -189,7 +211,7 @@
       "content_text": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
       "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
       "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-11-27T17:31:00.000Z",
+      "date_published": "2026-11-29T13:23:01.984Z",
       "tags": [
         "US Markets",
         "^GSPC",
@@ -403,26 +425,6 @@
         "AAPL",
         "MSFT",
         "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/is-the-stock-market-open-for-thanksgiving-the-answer-might-s-l3mg",
-      "url": "https://worldstocknews.online/article/is-the-stock-market-open-for-thanksgiving-the-answer-might-s-l3mg",
-      "title": "Is the stock market open for Thanksgiving? The answer might surprise you.",
-      "content_text": "The answer to the question of whether the stock market is open on Thanksgiving isn’t a simple yes or no, as the major exchanges are closed, but trading of equity futures is open for part of the day.",
-      "summary": "The answer to the question of whether the stock market is open on Thanksgiving isn’t a simple yes or no, as the major exchanges are closed, but trading of equity futures is open for part of the day.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-11-27T18:57:52.684Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
       ],
       "authors": [
         {
