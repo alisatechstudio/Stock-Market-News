@@ -4,39 +4,109 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/should-i-move-up-my-wedding-just-to-get-on-my-fiancs-health--nyra</loc>
+    <lastmod>2026-12-03T05:01:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T05:01:00.000Z</news:publication_date>
+      <news:title>Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/thanks-to-warren-buffett-i-found-three-magic-beans-for-my-fi-nyra</loc>
+    <lastmod>2026-12-03T04:36:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:36:00.000Z</news:publication_date>
+      <news:title>Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/i-have-a-700000-investment-account-my-adviser-wants-me-to-se-nyra</loc>
+    <lastmod>2026-12-03T03:45:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:45:00.000Z</news:publication_date>
+      <news:title>I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/he-wants-to-play-golf-my-husband-broke-his-promise-to-retire-nyra</loc>
+    <lastmod>2026-12-03T03:30:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T03:30:00.000Z</news:publication_date>
+      <news:title>‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-ea-nyra</loc>
+    <lastmod>2026-12-03T01:06:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T01:06:00.000Z</news:publication_date>
+      <news:title>Snowflake’s stock pops as blowout sales forecast outweighs earnings miss</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/warren-buffett-the-worlds-best-known-investor-and-former-cha-tzb1</loc>
@@ -124,7 +194,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-husband-covers-his-dads-housing-costs-while-his-sister-li-bzng</loc>
-    <lastmod>2026-11-30T22:30:00.000Z</lastmod>
+    <lastmod>2026-12-02T17:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -132,13 +202,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T22:30:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T17:42:06.656Z</news:publication_date>
       <news:title>My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/will-stocks-go-up-in-december-what-history-shows-for-the-dow-bznh</loc>
-    <lastmod>2026-11-30T22:29:00.000Z</lastmod>
+    <lastmod>2026-12-02T16:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -146,13 +216,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T22:29:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T16:42:06.656Z</news:publication_date>
       <news:title>Will stocks go up in December? What history shows for the Dow, S&amp;P 500 and Nasdaq.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/this-biotechs-stock-rocketed-92-after-lung-cancer-drug-outpe-bznh</loc>
-    <lastmod>2026-11-30T22:08:00.000Z</lastmod>
+    <lastmod>2026-12-02T15:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -160,13 +230,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T22:08:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T15:42:06.656Z</news:publication_date>
       <news:title>This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-husband-secretly-sends-his-ex-wife-1500-a-month-after-she-bznh</loc>
-    <lastmod>2026-11-30T22:00:00.000Z</lastmod>
+    <lastmod>2026-12-02T14:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -174,13 +244,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T22:00:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T14:42:06.656Z</news:publication_date>
       <news:title>My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/these-were-the-worst-performing-stocks-during-a-november-mar-bznh</loc>
-    <lastmod>2026-11-30T21:56:00.000Z</lastmod>
+    <lastmod>2026-12-02T13:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -188,13 +258,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T21:56:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T13:42:06.656Z</news:publication_date>
       <news:title>These were the worst-performing stocks during a November marked by market mood swings</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/china-restricts-exports-of-humanoid-robots-and-underlying-te-bznh</loc>
-    <lastmod>2026-12-01T02:56:04.000Z</lastmod>
+    <lastmod>2026-12-02T12:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -202,13 +272,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-01T02:56:04.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T12:42:06.656Z</news:publication_date>
       <news:title>China restricts exports of humanoid robots — and underlying tech</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/most-americans-believe-their-finances-will-get-better-next-y-1ons</loc>
-    <lastmod>2026-11-30T16:02:00.000Z</lastmod>
+    <lastmod>2026-12-02T11:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -216,13 +286,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T16:02:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T11:42:06.656Z</news:publication_date>
       <news:title>Most Americans believe their finances will get better next year. Here’s how to make that happen.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-1ons</loc>
-    <lastmod>2026-11-30T15:48:00.000Z</lastmod>
+    <lastmod>2026-12-02T10:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -230,13 +300,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T15:48:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T10:42:06.656Z</news:publication_date>
       <news:title>Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/before-buying-cheap-tech-stocks-consider-this-warning-sign-1ons</loc>
-    <lastmod>2026-11-30T15:39:00.000Z</lastmod>
+    <lastmod>2026-12-02T09:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -244,13 +314,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T15:39:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T09:42:06.656Z</news:publication_date>
       <news:title>Before buying cheap tech stocks, consider this warning sign</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/dads-are-using-paternity-leave-to-save-their-families-thousa-1ons</loc>
-    <lastmod>2026-11-30T15:10:00.000Z</lastmod>
+    <lastmod>2026-12-02T08:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -258,13 +328,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T15:10:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T08:42:06.656Z</news:publication_date>
       <news:title>Dads are using paternity leave to save their families thousands of dollars — but it’s still a ‘boss lottery’</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/this-biotechs-stock-rocketed-69-after-lung-cancer-drug-outpe-1ons</loc>
-    <lastmod>2026-11-30T14:51:00.000Z</lastmod>
+    <lastmod>2026-12-02T07:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -272,13 +342,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T14:51:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T07:42:06.656Z</news:publication_date>
       <news:title>This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/bill-ackman-sees-a-bull-run-to-end-2026-1ons</loc>
-    <lastmod>2026-11-30T13:39:19.000Z</lastmod>
+    <lastmod>2026-12-02T06:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -286,7 +356,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T13:39:19.000Z</news:publication_date>
+      <news:publication_date>2026-12-02T06:42:06.656Z</news:publication_date>
       <news:title>Bill Ackman sees a ‘bull run’ to end 2026</news:title>
     </news:news>
   </url>
@@ -348,7 +418,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/hourly-market-brief-mx12wgtd</loc>
-    <lastmod>2026-11-30T14:21:25.943Z</lastmod>
+    <lastmod>2026-12-02T01:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -356,13 +426,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T14:21:25.943Z</news:publication_date>
+      <news:publication_date>2026-12-02T01:42:06.656Z</news:publication_date>
       <news:title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-husband-spent-80000-on-a-boat-yet-says-my-plans-for-a-100-6knj</loc>
-    <lastmod>2026-11-30T13:21:25.943Z</lastmod>
+    <lastmod>2026-12-02T00:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -370,13 +440,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T13:21:25.943Z</news:publication_date>
+      <news:publication_date>2026-12-02T00:42:06.656Z</news:publication_date>
       <news:title>My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/hourly-market-brief-mx0aqs6i</loc>
-    <lastmod>2026-12-01T04:03:07.727Z</lastmod>
+    <lastmod>2026-12-01T23:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -384,13 +454,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-01T04:03:07.727Z</news:publication_date>
+      <news:publication_date>2026-12-01T23:42:06.656Z</news:publication_date>
       <news:title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/coming-next-year-medicare-advantage-plans-without-drug-cover-3s5u</loc>
-    <lastmod>2026-12-01T03:03:07.727Z</lastmod>
+    <lastmod>2026-12-01T22:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -398,13 +468,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-01T03:03:07.727Z</news:publication_date>
+      <news:publication_date>2026-12-01T22:42:06.656Z</news:publication_date>
       <news:title>Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/these-stocks-soared-the-most-during-a-wild-week-highlighted--0gxq</loc>
-    <lastmod>2026-12-01T02:03:07.727Z</lastmod>
+    <lastmod>2026-12-01T21:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -412,13 +482,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-01T02:03:07.727Z</news:publication_date>
+      <news:publication_date>2026-12-01T21:42:06.656Z</news:publication_date>
       <news:title>These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-warnings-behind-this-weeks-stock-market-rally-0gxq</loc>
-    <lastmod>2026-12-01T01:03:07.727Z</lastmod>
+    <lastmod>2026-12-01T20:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -426,13 +496,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-01T01:03:07.727Z</news:publication_date>
+      <news:publication_date>2026-12-01T20:42:06.656Z</news:publication_date>
       <news:title>The warnings behind this week’s stock-market rally</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/clearing-out-my-parents-house-was-a-legal-nightmare-how-can--0gxq</loc>
-    <lastmod>2026-12-01T00:03:07.727Z</lastmod>
+    <lastmod>2026-12-01T19:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -440,13 +510,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-01T00:03:07.727Z</news:publication_date>
+      <news:publication_date>2026-12-01T19:42:06.656Z</news:publication_date>
       <news:title>Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-sp-500-is-in-a-correction-bear-markets-and-recessions-do-0gxq</loc>
-    <lastmod>2026-11-30T07:21:25.943Z</lastmod>
+    <lastmod>2026-12-01T18:42:06.656Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -454,119 +524,49 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-30T07:21:25.943Z</news:publication_date>
+      <news:publication_date>2026-12-01T18:42:06.656Z</news:publication_date>
       <news:title>The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/clearing-out-my-parents-house-was-a-legal-nightmare-how-can--7prr</loc>
-    <lastmod>2026-11-30T06:21:25.943Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T06:21:25.943Z</news:publication_date>
-      <news:title>Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my children through the same ordeal?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/hollywood-hills-home-of-the-late-presley-gerber-listed-for-3-7prr</loc>
-    <lastmod>2026-11-30T05:21:25.943Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T05:21:25.943Z</news:publication_date>
-      <news:title>Hollywood Hills home of the late Presley Gerber listed for $3.6 million, 2 months after his death</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/is-the-stock-market-open-on-black-friday-7prr</loc>
-    <lastmod>2026-11-30T20:03:07.727Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:03:07.727Z</news:publication_date>
-      <news:title>Is the stock market open on Black Friday?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-0zpz</loc>
-    <lastmod>2026-11-30T19:03:07.727Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T19:03:07.727Z</news:publication_date>
-      <news:title>‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/im-terrified-of-a-market-crash-should-i-put-400000-of-my-1-m-0zq0</loc>
-    <lastmod>2026-11-30T18:03:07.727Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:03:07.727Z</news:publication_date>
-      <news:title>I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-02T05:03:07.727Z</lastmod>
+    <lastmod>2026-12-03T05:42:06.656Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
