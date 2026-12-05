@@ -13,6 +13,49 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/jensen-huangs-senate-performance-was-revealing-but-not-becau-9gaj",
+      "url": "https://worldstocknews.online/article/jensen-huangs-senate-performance-was-revealing-but-not-becau-9gaj",
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "content_text": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-05T18:01:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/trump-just-signed-a-law-to-speed-up-energy-projects-what-it--9gaj",
+      "url": "https://worldstocknews.online/article/trump-just-signed-a-law-to-speed-up-energy-projects-what-it--9gaj",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "content_text": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-05T16:58:33.000Z",
+      "tags": [
+        "Macro Economy",
+        "^TNX",
+        "CL=F",
+        "GC=F"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-f-kdal",
       "url": "https://worldstocknews.online/article/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-f-kdal",
       "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
@@ -383,46 +426,6 @@
         "AAPL",
         "MSFT",
         "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/top-chinese-golf-courses-shut-abruptly-in-biggest-scale-crac-n7wr",
-      "url": "https://worldstocknews.online/article/top-chinese-golf-courses-shut-abruptly-in-biggest-scale-crac-n7wr",
-      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-      "content_text": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-      "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-04T05:17:33.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/robot-startup-foundation-ceo-fires-co-founder-mike-leblanc-a-n7wr",
-      "url": "https://worldstocknews.online/article/robot-startup-foundation-ceo-fires-co-founder-mike-leblanc-a-n7wr",
-      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "content_text": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-04T02:13:48.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
       ],
       "authors": [
         {
