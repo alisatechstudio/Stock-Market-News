@@ -13,6 +13,27 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-f-kdal",
+      "url": "https://worldstocknews.online/article/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-f-kdal",
+      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "content_text": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+      "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-05T12:30:00.000Z",
+      "tags": [
+        "Macro Economy",
+        "^TNX",
+        "CL=F",
+        "GC=F"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/why-nvidias-ceo-says-he-cut-off-contact-with-alice-huang-and-ozwz",
       "url": "https://worldstocknews.online/article/why-nvidias-ceo-says-he-cut-off-contact-with-alice-huang-and-ozwz",
       "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
@@ -398,26 +419,6 @@
       "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
       "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
       "date_published": "2026-12-04T02:13:48.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/regulator-wants-to-rein-in-prediction-markets-incentive-prog-n7wr",
-      "url": "https://worldstocknews.online/article/regulator-wants-to-rein-in-prediction-markets-incentive-prog-n7wr",
-      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-      "content_text": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
-      "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-03T19:08:31.000Z",
       "tags": [
         "US Markets",
         "^GSPC",
