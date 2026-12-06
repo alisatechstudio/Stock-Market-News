@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/hourly-market-brief-mxbo28ih",
+      "url": "https://worldstocknews.online/article/hourly-market-brief-mxbo28ih",
+      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
+      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-06T09:56:09.815Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "^NDX",
+        "NVDA",
+        "BTC-USD"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/my-husband-covers-his-dads-housing-costs-while-his-sister-li-1sq4",
       "url": "https://worldstocknews.online/article/my-husband-covers-his-dads-housing-costs-while-his-sister-li-1sq4",
       "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
@@ -357,7 +379,7 @@
       "content_text": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
       "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
       "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-04T02:34:00.000Z",
+      "date_published": "2026-12-05T15:56:09.815Z",
       "tags": [
         "US Markets",
         "^GSPC",
@@ -404,28 +426,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/nvidias-jensen-huang-is-under-fire-and-ai-volatility-is-risi-n7wr",
-      "url": "https://worldstocknews.online/article/nvidias-jensen-huang-is-under-fire-and-ai-volatility-is-risi-n7wr",
-      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-      "content_text": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-      "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-05T05:59:55.978Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
       ],
       "authors": [
         {
