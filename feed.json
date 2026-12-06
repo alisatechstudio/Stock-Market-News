@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/dont-sleep-on-the-stock-market-today-trading-will-go-on-for--547j",
+      "url": "https://worldstocknews.online/article/dont-sleep-on-the-stock-market-today-trading-will-go-on-for--547j",
+      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+      "content_text": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+      "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-06T17:32:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/hourly-market-brief-mxbo28ih",
       "url": "https://worldstocknews.online/article/hourly-market-brief-mxbo28ih",
       "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
@@ -315,7 +337,7 @@
       "content_text": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
       "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
       "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-04T15:03:00.000Z",
+      "date_published": "2026-12-06T02:22:17.393Z",
       "tags": [
         "Tech & AI",
         "NVDA",
@@ -337,7 +359,7 @@
       "content_text": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
       "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
       "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-04T15:00:00.000Z",
+      "date_published": "2026-12-06T01:22:17.393Z",
       "tags": [
         "US Markets",
         "^GSPC",
@@ -357,7 +379,7 @@
       "content_text": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
       "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
       "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-04T14:59:00.000Z",
+      "date_published": "2026-12-06T00:22:17.393Z",
       "tags": [
         "Tech & AI",
         "NVDA",
@@ -406,26 +428,6 @@
         "AAPL",
         "MSFT",
         "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/warren-buffett-found-3-magic-beans-to-grow-your-wealth-i-fin-n7wr",
-      "url": "https://worldstocknews.online/article/warren-buffett-found-3-magic-beans-to-grow-your-wealth-i-fin-n7wr",
-      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "content_text": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-05T06:59:55.978Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
       ],
       "authors": [
         {
