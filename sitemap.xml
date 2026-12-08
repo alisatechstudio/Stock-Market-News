@@ -4,39 +4,123 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/how-to-stop-money-anxiety-from-ruining-your-holidays-without-krum</loc>
+    <lastmod>2026-12-08T20:40:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:40:00.000Z</news:publication_date>
+      <news:title>How to stop money anxiety from ruining your holidays — without ignoring your finances</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/doj-charges-3-people-with-smuggling-nvidia-chips-into-china--krum</loc>
+    <lastmod>2026-12-08T19:56:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:56:00.000Z</news:publication_date>
+      <news:title>DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big--krum</loc>
+    <lastmod>2026-12-08T19:43:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:43:00.000Z</news:publication_date>
+      <news:title>Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-a-krum</loc>
+    <lastmod>2026-12-08T19:12:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:12:00.000Z</news:publication_date>
+      <news:title>Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/4-reasons-inflation-may-have-peaked-krum</loc>
+    <lastmod>2026-12-08T19:05:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:05:00.000Z</news:publication_date>
+      <news:title>4 reasons inflation may have peaked</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/kalshi-and-wall-street-are-building-sports-indexes-claiming--krum</loc>
+    <lastmod>2026-12-08T16:48:19.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:48:19.000Z</news:publication_date>
+      <news:title>Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/how-apples-stock-earned-the-title-of-super-staple-within-you-bylp</loc>
@@ -166,7 +250,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-s0ym</loc>
-    <lastmod>2026-12-06T18:41:00.000Z</lastmod>
+    <lastmod>2026-12-08T04:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -174,13 +258,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T18:41:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-08T04:57:46.324Z</news:publication_date>
       <news:title>Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/dont-sleep-on-the-stock-market-today-trading-will-go-on-for--547j</loc>
-    <lastmod>2026-12-06T17:32:00.000Z</lastmod>
+    <lastmod>2026-12-08T03:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -188,13 +272,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T17:32:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-08T03:57:46.324Z</news:publication_date>
       <news:title>Don’t sleep on the stock market today. Trading will go on for 23 hours.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/hourly-market-brief-mxbo28ih</loc>
-    <lastmod>2026-12-06T09:56:09.815Z</lastmod>
+    <lastmod>2026-12-08T02:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -202,7 +286,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T09:56:09.815Z</news:publication_date>
+      <news:publication_date>2026-12-08T02:57:46.324Z</news:publication_date>
       <news:title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</news:title>
     </news:news>
   </url>
@@ -292,7 +376,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-sp-500-is-shaking-up-its-ranks-adding-these-stocks-from--ozx0</loc>
-    <lastmod>2026-12-06T14:44:01.376Z</lastmod>
+    <lastmod>2026-12-07T19:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -300,13 +384,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T14:44:01.376Z</news:publication_date>
+      <news:publication_date>2026-12-07T19:57:46.324Z</news:publication_date>
       <news:title>The S&amp;P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/it-was-8-years-of-torture-my-sister-emptied-my-parents-18-mi-ozx0</loc>
-    <lastmod>2026-12-06T13:44:01.376Z</lastmod>
+    <lastmod>2026-12-07T18:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -314,13 +398,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T13:44:01.376Z</news:publication_date>
+      <news:publication_date>2026-12-07T18:57:46.324Z</news:publication_date>
       <news:title>‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/nvidias-stock-falls-further-as-10-q-filing-is-delayed-due-to-rybm</loc>
-    <lastmod>2026-12-06T12:44:01.376Z</lastmod>
+    <lastmod>2026-12-07T17:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -328,13 +412,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T12:44:01.376Z</news:publication_date>
+      <news:publication_date>2026-12-07T17:57:46.324Z</news:publication_date>
       <news:title>Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-wife-and-i-have-4-million-in-a-traditional-401k-after-50--rybm</loc>
-    <lastmod>2026-12-06T11:44:01.376Z</lastmod>
+    <lastmod>2026-12-07T16:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -342,13 +426,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T11:44:01.376Z</news:publication_date>
+      <news:publication_date>2026-12-07T16:57:46.324Z</news:publication_date>
       <news:title>My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/we-live-on-a-pension-and-social-security-my-wife-and-i-are-f-rybm</loc>
-    <lastmod>2026-12-06T10:44:01.376Z</lastmod>
+    <lastmod>2026-12-07T15:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -356,13 +440,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T10:44:01.376Z</news:publication_date>
+      <news:publication_date>2026-12-07T15:57:46.324Z</news:publication_date>
       <news:title>‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/these-3-stocks-look-like-strong-bets-in-the-thriving-healthc-rybn</loc>
-    <lastmod>2026-12-06T09:44:01.376Z</lastmod>
+    <lastmod>2026-12-07T14:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -370,13 +454,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T09:44:01.376Z</news:publication_date>
+      <news:publication_date>2026-12-07T14:57:46.324Z</news:publication_date>
       <news:title>These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/odds-that-jensen-huang-departs-nvidia-again-rise-after-congr-rybn</loc>
-    <lastmod>2026-12-06T08:44:01.376Z</lastmod>
+    <lastmod>2026-12-07T13:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -384,7 +468,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T08:44:01.376Z</news:publication_date>
+      <news:publication_date>2026-12-07T13:57:46.324Z</news:publication_date>
       <news:title>Odds that Jensen Huang departs Nvidia again rise after congressional testimony</news:title>
     </news:news>
   </url>
@@ -432,7 +516,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-w-n7wq</loc>
-    <lastmod>2026-12-06T19:24:48.200Z</lastmod>
+    <lastmod>2026-12-07T09:57:46.324Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -440,133 +524,49 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T19:24:48.200Z</news:publication_date>
+      <news:publication_date>2026-12-07T09:57:46.324Z</news:publication_date>
       <news:title>Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurs-n7wq</loc>
-    <lastmod>2026-12-06T10:06:56.940Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:06:56.940Z</news:publication_date>
-      <news:title>‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/warren-buffett-found-3-magic-beans-to-grow-your-wealth-i-fin-n7wr</loc>
-    <lastmod>2026-12-06T09:06:56.940Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:06:56.940Z</news:publication_date>
-      <news:title>Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/nvidias-jensen-huang-is-under-fire-and-ai-volatility-is-risi-n7wr</loc>
-    <lastmod>2026-12-07T00:43:05.108Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:43:05.108Z</news:publication_date>
-      <news:title>Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&amp;P 500 really is.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/teslas-annual-meeting-covers-everything-under-the-sun-except-n7wr</loc>
-    <lastmod>2026-12-06T23:43:05.108Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T23:43:05.108Z</news:publication_date>
-      <news:title>Tesla’s annual meeting covers everything under the sun — except what investors care about most</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/top-chinese-golf-courses-shut-abruptly-in-biggest-scale-crac-n7wr</loc>
-    <lastmod>2026-12-06T14:24:48.200Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:24:48.200Z</news:publication_date>
-      <news:title>Top Chinese golf courses shut abruptly in &apos;biggest scale&apos; crackdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/robot-startup-foundation-ceo-fires-co-founder-mike-leblanc-a-n7wr</loc>
-    <lastmod>2026-12-06T13:24:48.200Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:24:48.200Z</news:publication_date>
-      <news:title>Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
+    <lastmod>2026-12-08T20:57:46.324Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
