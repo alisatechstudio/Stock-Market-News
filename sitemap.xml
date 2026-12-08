@@ -4,39 +4,53 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/how-apples-stock-earned-the-title-of-super-staple-within-you-bylp</loc>
+    <lastmod>2026-12-08T00:38:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T00:38:00.000Z</news:publication_date>
+      <news:title>How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-g-e05r</loc>
@@ -376,7 +390,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emer-zdxl</loc>
-    <lastmod>2026-12-06T02:22:17.393Z</lastmod>
+    <lastmod>2026-12-07T06:43:05.108Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -384,13 +398,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T02:22:17.393Z</news:publication_date>
+      <news:publication_date>2026-12-07T06:43:05.108Z</news:publication_date>
       <news:title>Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/we-have-4-million-in-a-traditional-401k-after-50-years-of-ma-zdxl</loc>
-    <lastmod>2026-12-06T01:22:17.393Z</lastmod>
+    <lastmod>2026-12-07T05:43:05.108Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -398,13 +412,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T01:22:17.393Z</news:publication_date>
+      <news:publication_date>2026-12-07T05:43:05.108Z</news:publication_date>
       <news:title>We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/nvidias-stock-slides-as-report-says-the-company-may-miss-its-zdxl</loc>
-    <lastmod>2026-12-06T00:22:17.393Z</lastmod>
+    <lastmod>2026-12-07T04:43:05.108Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -412,7 +426,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T00:22:17.393Z</news:publication_date>
+      <news:publication_date>2026-12-07T04:43:05.108Z</news:publication_date>
       <news:title>Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline</news:title>
     </news:news>
   </url>
@@ -460,7 +474,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/nvidias-jensen-huang-is-under-fire-and-ai-volatility-is-risi-n7wr</loc>
-    <lastmod>2026-12-06T08:06:56.940Z</lastmod>
+    <lastmod>2026-12-07T00:43:05.108Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -468,13 +482,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T08:06:56.940Z</news:publication_date>
+      <news:publication_date>2026-12-07T00:43:05.108Z</news:publication_date>
       <news:title>Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&amp;P 500 really is.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/teslas-annual-meeting-covers-everything-under-the-sun-except-n7wr</loc>
-    <lastmod>2026-12-06T07:06:56.940Z</lastmod>
+    <lastmod>2026-12-06T23:43:05.108Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -482,7 +496,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T07:06:56.940Z</news:publication_date>
+      <news:publication_date>2026-12-06T23:43:05.108Z</news:publication_date>
       <news:title>Tesla’s annual meeting covers everything under the sun — except what investors care about most</news:title>
     </news:news>
   </url>
@@ -515,58 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/regulator-wants-to-rein-in-prediction-markets-incentive-prog-n7wr</loc>
-    <lastmod>2026-12-06T12:24:48.200Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:24:48.200Z</news:publication_date>
-      <news:title>Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-07T23:24:48.200Z</lastmod>
+    <lastmod>2026-12-08T08:43:05.108Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
