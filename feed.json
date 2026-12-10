@@ -13,6 +13,176 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/im-55-inherited-an-850000-ira-and-owe-300000-on-my-house-at--0mqc",
+      "url": "https://worldstocknews.online/article/im-55-inherited-an-850000-ira-and-owe-300000-on-my-house-at--0mqc",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "content_text": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T02:00:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/im-68-retired-and-live-on-98000-a-year-would-a-400000-lump-s-0mqd",
+      "url": "https://worldstocknews.online/article/im-68-retired-and-live-on-98000-a-year-would-a-400000-lump-s-0mqd",
+      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "content_text": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+      "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T01:45:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-0mqd",
+      "url": "https://worldstocknews.online/article/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-0mqd",
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "content_text": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+      "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T01:05:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-d-0mqd",
+      "url": "https://worldstocknews.online/article/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-d-0mqd",
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "content_text": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T01:04:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sect-0mqd",
+      "url": "https://worldstocknews.online/article/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sect-0mqd",
+      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+      "content_text": "Software maker’s revenue projections, growth rate are red flags for investors.",
+      "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T01:03:00.000Z",
+      "tags": [
+        "Macro Economy",
+        "^TNX",
+        "CL=F",
+        "GC=F"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/chinese-ai-models-lose-ground-as-us-rivals-dominate-on-perfo-0mqd",
+      "url": "https://worldstocknews.online/article/chinese-ai-models-lose-ground-as-us-rivals-dominate-on-perfo-0mqd",
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "content_text": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T07:24:51.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/here-are-the-five-key-takeaways-from-the-fed-rate-decision-a-0mqd",
+      "url": "https://worldstocknews.online/article/here-are-the-five-key-takeaways-from-the-fed-rate-decision-a-0mqd",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "content_text": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-09T22:10:57.000Z",
+      "tags": [
+        "Macro Economy",
+        "^TNX",
+        "CL=F",
+        "GC=F"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/doublelines-gundlach-warns-of-classic-signs-of-credit-deteri-0mqd",
+      "url": "https://worldstocknews.online/article/doublelines-gundlach-warns-of-classic-signs-of-credit-deteri-0mqd",
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "content_text": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+      "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-09T22:31:06.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/bank-stocks-are-flashing-a-warning-about-consumers-and-the-e-v5vs",
       "url": "https://worldstocknews.online/article/bank-stocks-are-flashing-a-warning-about-consumers-and-the-e-v5vs",
       "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
@@ -256,180 +426,6 @@
         "AAPL",
         "MSFT",
         "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big--krum",
-      "url": "https://worldstocknews.online/article/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big--krum",
-      "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
-      "content_text": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
-      "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-08T19:43:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-a-krum",
-      "url": "https://worldstocknews.online/article/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-a-krum",
-      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-      "content_text": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-      "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-08T19:12:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/4-reasons-inflation-may-have-peaked-krum",
-      "url": "https://worldstocknews.online/article/4-reasons-inflation-may-have-peaked-krum",
-      "title": "4 reasons inflation may have peaked",
-      "content_text": "Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider.",
-      "summary": "Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-08T19:05:00.000Z",
-      "tags": [
-        "Macro Economy",
-        "^TNX",
-        "CL=F",
-        "GC=F"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/kalshi-and-wall-street-are-building-sports-indexes-claiming--krum",
-      "url": "https://worldstocknews.online/article/kalshi-and-wall-street-are-building-sports-indexes-claiming--krum",
-      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "content_text": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
-      "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-08T16:48:19.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/how-apples-stock-earned-the-title-of-super-staple-within-you-bylp",
-      "url": "https://worldstocknews.online/article/how-apples-stock-earned-the-title-of-super-staple-within-you-bylp",
-      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-      "content_text": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
-      "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-08T00:38:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-g-e05r",
-      "url": "https://worldstocknews.online/article/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-g-e05r",
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "content_text": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-07T23:15:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/how-235-stock-trading-is-going-as-nasdaq-and-nyse-arca-launc-e05r",
-      "url": "https://worldstocknews.online/article/how-235-stock-trading-is-going-as-nasdaq-and-nyse-arca-launc-e05r",
-      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "content_text": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-      "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-07T23:06:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryptio-e05r",
-      "url": "https://worldstocknews.online/article/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryptio-e05r",
-      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-      "content_text": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
-      "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-07T21:51:00.000Z",
-      "tags": [
-        "Crypto",
-        "BTC-USD",
-        "ETH-USD",
-        "COIN"
       ],
       "authors": [
         {
