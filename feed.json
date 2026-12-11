@@ -13,6 +13,110 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/gamestops-stock-drops-13-after-the-company-proposes-more-tha-esug",
+      "url": "https://worldstocknews.online/article/gamestops-stock-drops-13-after-the-company-proposes-more-tha-esug",
+      "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+      "content_text": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+      "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-11T00:16:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-esug",
+      "url": "https://worldstocknews.online/article/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-esug",
+      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "content_text": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+      "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T23:32:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/clearing-out-my-parents-house-was-a-legal-nightmare-how-can--esug",
+      "url": "https://worldstocknews.online/article/clearing-out-my-parents-house-was-a-legal-nightmare-how-can--esug",
+      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "content_text": "The Moneyist shares his five rules for downsizing.",
+      "summary": "The Moneyist shares his five rules for downsizing.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T22:45:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-esug",
+      "url": "https://worldstocknews.online/article/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-esug",
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "content_text": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+      "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T22:41:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/prediction-markets-whiff-on-time-person-of-the-year-after-da-esug",
+      "url": "https://worldstocknews.online/article/prediction-markets-whiff-on-time-person-of-the-year-after-da-esug",
+      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "content_text": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-10T21:12:47.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/im-55-inherited-an-850000-ira-and-owe-300000-on-my-house-at--0mqc",
       "url": "https://worldstocknews.online/article/im-55-inherited-an-850000-ira-and-owe-300000-on-my-house-at--0mqc",
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -324,108 +428,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/lululemon-is-staring-down-yet-another-reset-our-beloved-icon-db1m",
-      "url": "https://worldstocknews.online/article/lululemon-is-staring-down-yet-another-reset-our-beloved-icon-db1m",
-      "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-      "content_text": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
-      "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-09T01:03:00.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/my-brother-stole-550000-from-our-dying-mother-in-hospital-ri-db1m",
-      "url": "https://worldstocknews.online/article/my-brother-stole-550000-from-our-dying-mother-in-hospital-ri-db1m",
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "content_text": "“He was with a man in a black suit, asking her to sign a document.”",
-      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-09T00:31:00.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/jensen-huang-spotlight-hides-bigger-shift-in-us-china-tech-r-db1m",
-      "url": "https://worldstocknews.online/article/jensen-huang-spotlight-hides-bigger-shift-in-us-china-tech-r-db1m",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "content_text": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-09T02:19:47.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/how-to-stop-money-anxiety-from-ruining-your-holidays-without-krum",
-      "url": "https://worldstocknews.online/article/how-to-stop-money-anxiety-from-ruining-your-holidays-without-krum",
-      "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
-      "content_text": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
-      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-08T20:40:00.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/doj-charges-3-people-with-smuggling-nvidia-chips-into-china--krum",
-      "url": "https://worldstocknews.online/article/doj-charges-3-people-with-smuggling-nvidia-chips-into-china--krum",
-      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "content_text": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-08T19:56:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
       ],
       "authors": [
         {
