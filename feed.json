@@ -13,6 +13,49 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/micron-could-bump-nvidia-as-the-sp-500s-top-profit-grower-th-7oqi",
+      "url": "https://worldstocknews.online/article/micron-could-bump-nvidia-as-the-sp-500s-top-profit-grower-th-7oqi",
+      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "content_text": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+      "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-13T15:00:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/markets-fear-tighter-fed-policy-will-choke-economic-growth-t-7oqi",
+      "url": "https://worldstocknews.online/article/markets-fear-tighter-fed-policy-will-choke-economic-growth-t-7oqi",
+      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+      "content_text": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+      "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-13T14:00:00.000Z",
+      "tags": [
+        "Macro Economy",
+        "^TNX",
+        "CL=F",
+        "GC=F"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/im-giving-my-grandkids-money-when-they-turn-25-and-the-rest--k3m7",
       "url": "https://worldstocknews.online/article/im-giving-my-grandkids-money-when-they-turn-25-and-the-rest--k3m7",
       "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
@@ -374,48 +417,6 @@
       "summary": "The Moneyist shares his five rules for downsizing.",
       "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
       "date_published": "2026-12-12T07:43:51.828Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-esug",
-      "url": "https://worldstocknews.online/article/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-esug",
-      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-      "content_text": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
-      "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-12T06:43:51.828Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/prediction-markets-whiff-on-time-person-of-the-year-after-da-esug",
-      "url": "https://worldstocknews.online/article/prediction-markets-whiff-on-time-person-of-the-year-after-da-esug",
-      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-      "content_text": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-12T05:43:51.828Z",
       "tags": [
         "US Markets",
         "^GSPC",
