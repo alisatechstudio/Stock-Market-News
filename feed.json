@@ -13,6 +13,90 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/my-late-mother-promised-me-her-jewelry-10-years-ago-now-my-s-p2ux",
+      "url": "https://worldstocknews.online/article/my-late-mother-promised-me-her-jewelry-10-years-ago-now-my-s-p2ux",
+      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+      "content_text": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-16T02:30:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-p2ux",
+      "url": "https://worldstocknews.online/article/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-p2ux",
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "content_text": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+      "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-16T01:35:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/prediction-markets-see-a-lower-likelihood-of-the-sp-500-endi-p2ux",
+      "url": "https://worldstocknews.online/article/prediction-markets-see-a-lower-likelihood-of-the-sp-500-endi-p2ux",
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "content_text": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+      "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-15T19:25:23.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/new-york-fed-president-williams-points-to-more-rate-hikes-ci-p2ux",
+      "url": "https://worldstocknews.online/article/new-york-fed-president-williams-points-to-more-rate-hikes-ci-p2ux",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "content_text": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-15T20:34:26.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-out-fkqt",
       "url": "https://worldstocknews.online/article/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-out-fkqt",
       "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
@@ -305,7 +389,7 @@
       "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
       "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
       "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-14T05:56:41.023Z",
+      "date_published": "2026-12-15T13:10:39.784Z",
       "tags": [
         "US Markets",
         "^GSPC",
@@ -334,90 +418,6 @@
         "AAPL",
         "MSFT",
         "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/markets-fear-tighter-fed-policy-will-choke-economic-growth-t-7oqi",
-      "url": "https://worldstocknews.online/article/markets-fear-tighter-fed-policy-will-choke-economic-growth-t-7oqi",
-      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-      "content_text": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
-      "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-15T00:07:28.563Z",
-      "tags": [
-        "Macro Economy",
-        "^TNX",
-        "CL=F",
-        "GC=F"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/im-giving-my-grandkids-money-when-they-turn-25-and-the-rest--k3m7",
-      "url": "https://worldstocknews.online/article/im-giving-my-grandkids-money-when-they-turn-25-and-the-rest--k3m7",
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "content_text": "“I finally decided on two separate brokerage accounts.”",
-      "summary": "“I finally decided on two separate brokerage accounts.”",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-14T12:54:46.553Z",
-      "tags": [
-        "Macro Economy",
-        "^TNX",
-        "CL=F",
-        "GC=F"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/the-iran-war-is-costing-american-families-2340-each-the-feds-k3m7",
-      "url": "https://worldstocknews.online/article/the-iran-war-is-costing-american-families-2340-each-the-feds-k3m7",
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "content_text": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-      "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-14T11:54:46.553Z",
-      "tags": [
-        "Macro Economy",
-        "^TNX",
-        "CL=F",
-        "GC=F"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/not-crawl-under-your-desk-situation-but-janus-henderson-inve-k3m7",
-      "url": "https://worldstocknews.online/article/not-crawl-under-your-desk-situation-but-janus-henderson-inve-k3m7",
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-      "content_text": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-      "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-14T10:54:46.553Z",
-      "tags": [
-        "Macro Economy",
-        "^TNX",
-        "CL=F",
-        "GC=F"
       ],
       "authors": [
         {
