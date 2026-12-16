@@ -4,39 +4,137 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/heres-how-to-get-your-spark-back-at-work-ae3d</loc>
+    <lastmod>2026-12-16T19:04:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:04:00.000Z</news:publication_date>
+      <news:title>Here’s how to get your spark back at work</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/bond-market-warnings-about-an-economic-slowdown-are-growing--ae3e</loc>
+    <lastmod>2026-12-16T18:49:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:49:00.000Z</news:publication_date>
+      <news:title>Bond-market warnings about an economic slowdown are growing louder by the day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/bitcoin-is-trading-31-below-its-fair-value-estimate-why-cont-ae3e</loc>
+    <lastmod>2026-12-16T18:30:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:30:00.000Z</news:publication_date>
+      <news:title>Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/dont-blame-your-doctor-for-being-burned-out-and-distracted-t-ae3e</loc>
+    <lastmod>2026-12-16T18:19:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:19:00.000Z</news:publication_date>
+      <news:title>Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomor-ae3e</loc>
+    <lastmod>2026-12-16T18:15:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:15:00.000Z</news:publication_date>
+      <news:title>The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/pirro-slams-jpmorgan-chase-capital-one-for-debanking-trump-b-ae3e</loc>
+    <lastmod>2026-12-16T18:52:01.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:52:01.000Z</news:publication_date>
+      <news:title>Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/banks-record-losing-streak-plunges-sector-into-bear-market-t-ae3e</loc>
+    <lastmod>2026-12-16T18:09:56.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:09:56.000Z</news:publication_date>
+      <news:title>Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-late-mother-promised-me-her-jewelry-10-years-ago-now-my-s-p2ux</loc>
@@ -264,7 +362,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/ai-infrastructure-spending-could-hit-a-ceiling-next-year-jpm-jilo</loc>
-    <lastmod>2026-12-14T14:35:08.000Z</lastmod>
+    <lastmod>2026-12-15T19:11:05.146Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -272,13 +370,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T14:35:08.000Z</news:publication_date>
+      <news:publication_date>2026-12-15T19:11:05.146Z</news:publication_date>
       <news:title>AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&amp;A chief says</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/st-louis-fed-president-musalem-sees-a-few-more-rate-hikes-to-jilo</loc>
-    <lastmod>2026-12-14T14:31:33.000Z</lastmod>
+    <lastmod>2026-12-15T18:11:05.146Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -286,7 +384,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T14:31:33.000Z</news:publication_date>
+      <news:publication_date>2026-12-15T18:11:05.146Z</news:publication_date>
       <news:title>St. Louis Fed President Musalem sees &apos;a few more&apos; rate hikes to control inflation</news:title>
     </news:news>
   </url>
@@ -334,7 +432,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/im-giving-my-grandkids-money-when-they-turn-25-and-the-rest--k3m7</loc>
-    <lastmod>2026-12-14T12:54:46.553Z</lastmod>
+    <lastmod>2026-12-15T14:11:05.146Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -342,13 +440,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T12:54:46.553Z</news:publication_date>
+      <news:publication_date>2026-12-15T14:11:05.146Z</news:publication_date>
       <news:title>I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-iran-war-is-costing-american-families-2340-each-the-feds-k3m7</loc>
-    <lastmod>2026-12-14T11:54:46.553Z</lastmod>
+    <lastmod>2026-12-15T13:11:05.146Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -356,13 +454,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T11:54:46.553Z</news:publication_date>
+      <news:publication_date>2026-12-15T13:11:05.146Z</news:publication_date>
       <news:title>The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/not-crawl-under-your-desk-situation-but-janus-henderson-inve-k3m7</loc>
-    <lastmod>2026-12-14T10:54:46.553Z</lastmod>
+    <lastmod>2026-12-15T12:11:05.146Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -370,13 +468,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T10:54:46.553Z</news:publication_date>
+      <news:publication_date>2026-12-15T12:11:05.146Z</news:publication_date>
       <news:title>&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/not-a-glass-half-empty-market-pimco-sees-fixed-income-etfs-a-k3m7</loc>
-    <lastmod>2026-12-14T09:54:46.553Z</lastmod>
+    <lastmod>2026-12-15T11:11:05.146Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -384,7 +482,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T09:54:46.553Z</news:publication_date>
+      <news:publication_date>2026-12-15T11:11:05.146Z</news:publication_date>
       <news:title>&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility</news:title>
     </news:news>
   </url>
@@ -431,142 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/19-stocks-that-were-up-at-least-5-as-the-sp-500-sank-this-we-rcxo</loc>
-    <lastmod>2026-12-15T03:10:39.784Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:10:39.784Z</news:publication_date>
-      <news:title>19 stocks that were up at least 5% as the S&amp;P 500 sank this week</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/feds-goolsbee-worries-that-inflation-is-getting-worse-waller-rcxo</loc>
-    <lastmod>2026-12-15T02:10:39.784Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:10:39.784Z</news:publication_date>
-      <news:title>Fed&apos;s Goolsbee worries that inflation is &apos;getting worse&apos;; Waller presses case for more hikes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-por-4i1d</loc>
-    <lastmod>2026-12-14T14:07:28.563Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:07:28.563Z</news:publication_date>
-      <news:title>TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-a-4i1e</loc>
-    <lastmod>2026-12-14T13:07:28.563Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:07:28.563Z</news:publication_date>
-      <news:title>Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/gadi-eisenkots-rise-to-power-in-israel-sends-oil-prices-tumb-4i1e</loc>
-    <lastmod>2026-12-14T12:07:28.563Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:07:28.563Z</news:publication_date>
-      <news:title>Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/what-made-the-fed-change-its-tune-on-inflation-and-start-tal-4i1e</loc>
-    <lastmod>2026-12-14T11:07:28.563Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T11:07:28.563Z</news:publication_date>
-      <news:title>What made the Fed change its tune on inflation — and start talking tough about raising rates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-l-4i1e</loc>
-    <lastmod>2026-12-14T10:07:28.563Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:07:28.563Z</news:publication_date>
-      <news:title>‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-16T08:10:39.784Z</lastmod>
+    <lastmod>2026-12-16T19:11:05.146Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
