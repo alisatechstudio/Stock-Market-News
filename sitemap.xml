@@ -4,39 +4,95 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/move-over-wegovy-americans-will-have-a-new-weight-loss-shot--b1oj</loc>
+    <lastmod>2026-12-17T23:07:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T23:07:00.000Z</news:publication_date>
+      <news:title>Move over, Wegovy. Americans will have a new weight-loss shot to choose from.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/for-the-first-time-since-the-1930s-more-people-left-the-us-t-b1ok</loc>
+    <lastmod>2026-12-17T22:51:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:51:00.000Z</news:publication_date>
+      <news:title>For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/nikes-earnings-test-wall-streets-patience-with-a-turnaround--b1ok</loc>
+    <lastmod>2026-12-17T22:27:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:27:00.000Z</news:publication_date>
+      <news:title>Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/nvidias-stock-books-its-biggest-gain-since-the-day-of-jensen-b1ok</loc>
+    <lastmod>2026-12-17T21:44:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:44:00.000Z</news:publication_date>
+      <news:title>Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-8sj2</loc>
@@ -473,100 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/new-york-fed-president-williams-points-to-more-rate-hikes-ci-p2ux</loc>
-    <lastmod>2026-12-15T20:34:26.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:34:26.000Z</news:publication_date>
-      <news:title>New York Fed President Williams points to more rate hikes, cites AI&apos;s impact</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-out-fkqt</loc>
-    <lastmod>2026-12-16T10:25:30.550Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:25:30.550Z</news:publication_date>
-      <news:title>Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/well-never-run-out-of-money-my-husband-and-i-are-retired-wit-fkqu</loc>
-    <lastmod>2026-12-16T09:25:30.550Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:25:30.550Z</news:publication_date>
-      <news:title>‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-y-fkqu</loc>
-    <lastmod>2026-12-16T08:25:30.550Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:25:30.550Z</news:publication_date>
-      <news:title>Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-17T19:25:30.550Z</lastmod>
+    <lastmod>2026-12-17T23:11:12.693Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
