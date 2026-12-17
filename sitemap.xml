@@ -4,39 +4,123 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyi-31xz</loc>
+    <lastmod>2026-12-17T14:31:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:31:00.000Z</news:publication_date>
+      <news:title>The soup aisle is getting a makeover thanks to America’s unyielding quest for protein</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-ne-31xz</loc>
+    <lastmod>2026-12-17T14:30:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:30:00.000Z</news:publication_date>
+      <news:title>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-ea-31xz</loc>
+    <lastmod>2026-12-17T14:27:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:27:00.000Z</news:publication_date>
+      <news:title>Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/the-two-months-that-could-shape-jensen-huangs-future-at-nvid-31xz</loc>
+    <lastmod>2026-12-17T14:09:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:09:00.000Z</news:publication_date>
+      <news:title>The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-se-31xz</loc>
+    <lastmod>2026-12-17T14:03:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:03:00.000Z</news:publication_date>
+      <news:title>Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/up-and-coming-cybersecurity-companies-may-get-edge-in-battle-31xz</loc>
+    <lastmod>2026-12-17T13:51:23.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:51:23.000Z</news:publication_date>
+      <news:title>Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here&apos;s why</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-ju-e43s</loc>
@@ -445,128 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/im-so-stressed-my-wife-wants-to-buy-a-450000-home-but-we-hav-jilo</loc>
-    <lastmod>2026-12-15T23:08:57.316Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:08:57.316Z</news:publication_date>
-      <news:title>‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/warren-buffett-left-99-of-his-estate-to-charity-but-thats-no-jilo</loc>
-    <lastmod>2026-12-15T22:08:57.316Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:08:57.316Z</news:publication_date>
-      <news:title>Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/a-new-social-security-proposal-would-raise-taxes-but-also-be-jilo</loc>
-    <lastmod>2026-12-15T21:08:57.316Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:08:57.316Z</news:publication_date>
-      <news:title>A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/why-this-stock-market-correction-still-hasnt-hit-bottom-jilo</loc>
-    <lastmod>2026-12-15T20:08:57.316Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:08:57.316Z</news:publication_date>
-      <news:title>Why this stock-market correction still hasn’t hit bottom</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/ai-infrastructure-spending-could-hit-a-ceiling-next-year-jpm-jilo</loc>
-    <lastmod>2026-12-15T19:11:05.146Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:11:05.146Z</news:publication_date>
-      <news:title>AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&amp;A chief says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/st-louis-fed-president-musalem-sees-a-few-more-rate-hikes-to-jilo</loc>
-    <lastmod>2026-12-15T18:11:05.146Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:11:05.146Z</news:publication_date>
-      <news:title>St. Louis Fed President Musalem sees &apos;a few more&apos; rate hikes to control inflation</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-17T07:49:48.606Z</lastmod>
+    <lastmod>2026-12-17T14:41:06.378Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
