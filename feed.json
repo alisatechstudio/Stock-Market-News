@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/hourly-market-brief-mxsr6avl",
+      "url": "https://worldstocknews.online/article/hourly-market-brief-mxsr6avl",
+      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
+      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-18T08:55:23.425Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "^NDX",
+        "NVDA",
+        "BTC-USD"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/nike-tests-wall-streets-patience-with-a-turnaround-thats-tak-47zq",
       "url": "https://worldstocknews.online/article/nike-tests-wall-streets-patience-with-a-turnaround-thats-tak-47zq",
       "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
@@ -404,26 +426,6 @@
       "summary": "“My wife loves it and calls it her happy place.”",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "date_published": "2026-12-17T01:16:00.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/my-son-will-receive-a-300000-settlement-from-a-lawsuit-how-d-e43s",
-      "url": "https://worldstocknews.online/article/my-son-will-receive-a-300000-settlement-from-a-lawsuit-how-d-e43s",
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "content_text": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-17T01:15:00.000Z",
       "tags": [
         "US Markets",
         "^GSPC",
