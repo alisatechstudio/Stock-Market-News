@@ -13,6 +13,50 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/nike-tests-wall-streets-patience-with-a-turnaround-thats-tak-47zq",
+      "url": "https://worldstocknews.online/article/nike-tests-wall-streets-patience-with-a-turnaround-thats-tak-47zq",
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "content_text": "Revenue drops again, with particular weakness in Greater China.",
+      "summary": "Revenue drops again, with particular weakness in Greater China.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-18T02:46:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/microns-days-of-blowout-earnings-forecasts-may-be-in-the-pas-47zq",
+      "url": "https://worldstocknews.online/article/microns-days-of-blowout-earnings-forecasts-may-be-in-the-pas-47zq",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "content_text": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-18T01:07:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/move-over-wegovy-americans-will-have-a-new-weight-loss-shot--b1oj",
       "url": "https://worldstocknews.online/article/move-over-wegovy-americans-will-have-a-new-weight-loss-shot--b1oj",
       "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
@@ -384,50 +428,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/small-businesses-are-betting-against-their-own-losses-heres--e43s",
-      "url": "https://worldstocknews.online/article/small-businesses-are-betting-against-their-own-losses-heres--e43s",
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "content_text": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-17T05:07:40.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/we-were-basically-flying-blind-schwab-customers-bristle-as-p-2m7n",
-      "url": "https://worldstocknews.online/article/we-were-basically-flying-blind-schwab-customers-bristle-as-p-2m7n",
-      "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-      "content_text": "Options traders who favor the platform said the outage made it difficult to manage their positions",
-      "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-16T23:27:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
       ],
       "authors": [
         {
