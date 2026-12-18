@@ -4,39 +4,123 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/warren-buffetts-will-is-full-of-information-but-is-it-too-mu-aefw</loc>
+    <lastmod>2026-12-18T18:37:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:37:00.000Z</news:publication_date>
+      <news:title>Warren Buffett’s will is full of information — but is it too much information?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/this-app-gives-strangers-a-veto-over-your-impulse-buys-more--aefw</loc>
+    <lastmod>2026-12-18T18:25:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:25:00.000Z</news:publication_date>
+      <news:title>This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/my-best-friend-paused-paying-off-her-61000-in-student-loans--aefw</loc>
+    <lastmod>2026-12-18T18:24:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:24:00.000Z</news:publication_date>
+      <news:title>My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-y-aefw</loc>
+    <lastmod>2026-12-18T18:18:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:18:00.000Z</news:publication_date>
+      <news:title>Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/we-traveled-to-italy-on-a-social-security-budget-and-saved-h-aefw</loc>
+    <lastmod>2026-12-18T18:14:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:14:00.000Z</news:publication_date>
+      <news:title>We traveled to Italy on a Social Security budget — and saved hundreds using AI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/prediction-market-odds-of-lutnick-leaving-commerce-fall-afte-aefw</loc>
+    <lastmod>2026-12-18T17:09:50.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T17:09:50.000Z</news:publication_date>
+      <news:title>Prediction market odds of Lutnick leaving Commerce fall after Senate hearing</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/im-so-stressed-my-wife-wants-to-buy-a-450000-home-but-we-hav-64cp</loc>
@@ -445,128 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn--2m7n</loc>
-    <lastmod>2026-12-16T22:48:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:48:00.000Z</news:publication_date>
-      <news:title>Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/nvidias-stock-edges-higher-but-the-companys-challenges-are-m-2m7o</loc>
-    <lastmod>2026-12-16T22:46:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:46:00.000Z</news:publication_date>
-      <news:title>Nvidia’s stock edges higher, but the company’s challenges are mounting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/microns-earnings-report-is-expected-to-show-major-growth-but-2m7o</loc>
-    <lastmod>2026-12-16T21:54:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:54:00.000Z</news:publication_date>
-      <news:title>Micron’s earnings report is expected to show major growth — but Wall Street is jittery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/for-the-first-time-since-1941-the-sp-500-is-on-pace-to-book--2m7o</loc>
-    <lastmod>2026-12-16T21:41:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T21:41:00.000Z</news:publication_date>
-      <news:title>For the first time since 1941, the S&amp;P 500 is on pace to book losses in each of the final four months of a year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/charles-schwabs-thinkorswim-trading-platform-experiencing-ou-2m7o</loc>
-    <lastmod>2026-12-16T22:11:21.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T22:11:21.000Z</news:publication_date>
-      <news:title>Charles Schwab&apos;s Thinkorswim trading platform experiencing outage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/heres-how-to-get-your-spark-back-at-work-ae3d</loc>
-    <lastmod>2026-12-16T19:04:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:04:00.000Z</news:publication_date>
-      <news:title>Here’s how to get your spark back at work</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-18T15:27:09.624Z</lastmod>
+    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
