@@ -4,39 +4,109 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my--edcy</loc>
+    <lastmod>2026-12-18T23:32:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T23:32:00.000Z</news:publication_date>
+      <news:title>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valua-edcy</loc>
+    <lastmod>2026-12-18T23:12:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T23:12:00.000Z</news:publication_date>
+      <news:title>Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win--edcy</loc>
+    <lastmod>2026-12-18T22:01:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:01:00.000Z</news:publication_date>
+      <news:title>Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-edcy</loc>
+    <lastmod>2026-12-18T21:47:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:47:00.000Z</news:publication_date>
+      <news:title>How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/us-soldier-convicted-of-wire-fraud-in-polymarket-bets-case-o-edcy</loc>
+    <lastmod>2026-12-18T23:35:23.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T23:35:23.000Z</news:publication_date>
+      <news:title>U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/warren-buffetts-will-is-full-of-information-but-is-it-too-mu-aefw</loc>
@@ -459,114 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-ju-e43s</loc>
-    <lastmod>2026-12-17T01:30:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T01:30:00.000Z</news:publication_date>
-      <news:title>I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-e43s</loc>
-    <lastmod>2026-12-17T01:16:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T01:16:00.000Z</news:publication_date>
-      <news:title>My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/my-son-will-receive-a-300000-settlement-from-a-lawsuit-how-d-e43s</loc>
-    <lastmod>2026-12-17T01:15:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T01:15:00.000Z</news:publication_date>
-      <news:title>My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/small-businesses-are-betting-against-their-own-losses-heres--e43s</loc>
-    <lastmod>2026-12-17T05:07:40.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T05:07:40.000Z</news:publication_date>
-      <news:title>Small businesses are betting against their own losses. Here’s how it could pay off</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/we-were-basically-flying-blind-schwab-customers-bristle-as-p-2m7n</loc>
-    <lastmod>2026-12-16T23:27:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T23:27:00.000Z</news:publication_date>
-      <news:title>‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-18T20:10:25.281Z</lastmod>
+    <lastmod>2026-12-18T23:57:27.539Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
