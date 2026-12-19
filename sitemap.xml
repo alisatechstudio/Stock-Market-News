@@ -4,39 +4,67 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to--4jql</loc>
+    <lastmod>2026-12-19T15:00:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:00:00.000Z</news:publication_date>
+      <news:title>Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-wi-4jql</loc>
+    <lastmod>2026-12-19T14:00:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:00:00.000Z</news:publication_date>
+      <news:title>The economy is beset by high inflation and an AI backlash. Will the new year be better?</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/hourly-market-brief-mxu88ynu</loc>
@@ -446,7 +474,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/jpmorgans-bankers-for-the-ultra-rich-are-getting-a-small-arm-8sj2</loc>
-    <lastmod>2026-12-17T14:30:01.000Z</lastmod>
+    <lastmod>2026-12-18T07:13:36.537Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -454,7 +482,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:30:01.000Z</news:publication_date>
+      <news:publication_date>2026-12-18T07:13:36.537Z</news:publication_date>
       <news:title>JPMorgan&apos;s bankers for the ultra rich are getting a small army of AI agents</news:title>
     </news:news>
   </url>
@@ -474,7 +502,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyi-31xz</loc>
-    <lastmod>2026-12-17T14:31:00.000Z</lastmod>
+    <lastmod>2026-12-18T05:13:36.537Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -482,13 +510,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:31:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-18T05:13:36.537Z</news:publication_date>
       <news:title>The soup aisle is getting a makeover thanks to America’s unyielding quest for protein</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-ne-31xz</loc>
-    <lastmod>2026-12-17T14:30:00.000Z</lastmod>
+    <lastmod>2026-12-18T04:13:36.537Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -496,77 +524,49 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:30:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-18T04:13:36.537Z</news:publication_date>
       <news:title>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-ea-31xz</loc>
-    <lastmod>2026-12-17T14:27:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:27:00.000Z</news:publication_date>
-      <news:title>Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/the-two-months-that-could-shape-jensen-huangs-future-at-nvid-31xz</loc>
-    <lastmod>2026-12-17T14:09:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:09:00.000Z</news:publication_date>
-      <news:title>The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-19T15:13:36.537Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -13,6 +13,48 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to--4jql",
+      "url": "https://worldstocknews.online/article/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to--4jql",
+      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+      "content_text": "How to prepare your kids for those pervasive consumer installment loans.",
+      "summary": "How to prepare your kids for those pervasive consumer installment loans.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-19T15:00:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-wi-4jql",
+      "url": "https://worldstocknews.online/article/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-wi-4jql",
+      "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+      "content_text": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+      "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-19T14:00:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/hourly-market-brief-mxu88ynu",
       "url": "https://worldstocknews.online/article/hourly-market-brief-mxu88ynu",
       "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
@@ -389,50 +431,6 @@
         "AAPL",
         "MSFT",
         "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/new-york-fed-president-williams-says-ai-driven-inflation-lik-64cq",
-      "url": "https://worldstocknews.online/article/new-york-fed-president-williams-says-ai-driven-inflation-lik-64cq",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "content_text": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T14:48:16.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/hourly-market-brief-mxsr6avl",
-      "url": "https://worldstocknews.online/article/hourly-market-brief-mxsr6avl",
-      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
-      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
-      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T08:55:23.425Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "^NDX",
-        "NVDA",
-        "BTC-USD"
       ],
       "authors": [
         {
