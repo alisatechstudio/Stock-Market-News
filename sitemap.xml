@@ -4,39 +4,81 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-ne-ydx8</loc>
+    <lastmod>2026-12-19T22:00:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:00:00.000Z</news:publication_date>
+      <news:title>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/my-brother-is-broke-my-parents-are-selling-him-their-850000--ydx8</loc>
+    <lastmod>2026-12-19T22:00:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:00:00.000Z</news:publication_date>
+      <news:title>My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/my-late-mother-promised-me-her-20000-jewelry-collection-10-y-ydx8</loc>
+    <lastmod>2026-12-19T20:00:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:00:00.000Z</news:publication_date>
+      <news:title>My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/wired-headphones-and-digital-cameras-are-topping-wish-lists--1bnl</loc>
@@ -418,7 +460,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/nikes-earnings-test-wall-streets-patience-with-a-turnaround--b1ok</loc>
-    <lastmod>2026-12-17T22:27:00.000Z</lastmod>
+    <lastmod>2026-12-18T15:36:43.128Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -426,13 +468,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T22:27:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-18T15:36:43.128Z</news:publication_date>
       <news:title>Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/nvidias-stock-books-its-biggest-gain-since-the-day-of-jensen-b1ok</loc>
-    <lastmod>2026-12-17T21:44:00.000Z</lastmod>
+    <lastmod>2026-12-18T14:36:43.128Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -440,7 +482,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T21:44:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-18T14:36:43.128Z</news:publication_date>
       <news:title>Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO</news:title>
     </news:news>
   </url>
@@ -487,86 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/jpmorgans-bankers-for-the-ultra-rich-are-getting-a-small-arm-8sj2</loc>
-    <lastmod>2026-12-18T07:13:36.537Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:13:36.537Z</news:publication_date>
-      <news:title>JPMorgan&apos;s bankers for the ultra rich are getting a small army of AI agents</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/chicago-feds-goolsbee-warns-ai-is-posing-dangerous-inflation-8sj2</loc>
-    <lastmod>2026-12-18T09:23:02.585Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:23:02.585Z</news:publication_date>
-      <news:title>Chicago Fed&apos;s Goolsbee warns AI is posing &apos;dangerous&apos; inflation threat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyi-31xz</loc>
-    <lastmod>2026-12-18T05:13:36.537Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:13:36.537Z</news:publication_date>
-      <news:title>The soup aisle is getting a makeover thanks to America’s unyielding quest for protein</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-19T19:23:02.585Z</lastmod>
+    <lastmod>2026-12-19T22:36:43.128Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
