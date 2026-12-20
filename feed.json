@@ -13,6 +13,26 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/stocks-just-surged-out-of-correction-territory-why-thats-act-mfq4",
+      "url": "https://worldstocknews.online/article/stocks-just-surged-out-of-correction-territory-why-thats-act-mfq4",
+      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+      "content_text": "Contrarian analysts continue to believe the market’s trend is down",
+      "summary": "Contrarian analysts continue to believe the market’s trend is down",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-20T13:00:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/hourly-market-brief-mxviddb1",
       "url": "https://worldstocknews.online/article/hourly-market-brief-mxviddb1",
       "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
@@ -407,26 +427,6 @@
         "^TNX",
         "CL=F",
         "GC=F"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-y-aefw",
-      "url": "https://worldstocknews.online/article/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-y-aefw",
-      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-      "content_text": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T18:18:00.000Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
       ],
       "authors": [
         {
