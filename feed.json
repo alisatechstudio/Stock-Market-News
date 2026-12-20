@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/hourly-market-brief-mxviddb1",
+      "url": "https://worldstocknews.online/article/hourly-market-brief-mxviddb1",
+      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
+      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-20T07:12:15.289Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "^NDX",
+        "NVDA",
+        "BTC-USD"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/my-son-will-receive-a-300000-settlement-from-a-lawsuit-how-d-4q7o",
       "url": "https://worldstocknews.online/article/my-son-will-receive-a-300000-settlement-from-a-lawsuit-how-d-4q7o",
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -405,28 +427,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/we-traveled-to-italy-on-a-social-security-budget-and-saved-h-aefw",
-      "url": "https://worldstocknews.online/article/we-traveled-to-italy-on-a-social-security-budget-and-saved-h-aefw",
-      "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
-      "content_text": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-      "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T18:14:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
       ],
       "authors": [
         {
