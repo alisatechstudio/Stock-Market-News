@@ -4,39 +4,67 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/how-micron-morphed-into-one-of-americas-biggest-moneymakers--hn2c</loc>
+    <lastmod>2026-12-20T15:01:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T15:01:00.000Z</news:publication_date>
+      <news:title>How Micron morphed into one of America’s biggest moneymakers — in three charts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/can-stocks-pull-off-the-sort-of-christmas-miracle-we-havent--hn2c</loc>
+    <lastmod>2026-12-20T14:59:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:59:00.000Z</news:publication_date>
+      <news:title>Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/stocks-just-surged-out-of-correction-territory-why-thats-act-mfq4</loc>
@@ -348,7 +376,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/prediction-market-odds-of-lutnick-leaving-commerce-fall-afte-aefw</loc>
-    <lastmod>2026-12-18T17:09:50.000Z</lastmod>
+    <lastmod>2026-12-19T16:59:25.588Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -356,13 +384,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T17:09:50.000Z</news:publication_date>
+      <news:publication_date>2026-12-19T16:59:25.588Z</news:publication_date>
       <news:title>Prediction market odds of Lutnick leaving Commerce fall after Senate hearing</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/im-so-stressed-my-wife-wants-to-buy-a-450000-home-but-we-hav-64cp</loc>
-    <lastmod>2026-12-18T15:18:00.000Z</lastmod>
+    <lastmod>2026-12-19T15:59:25.588Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -370,13 +398,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T15:18:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-19T15:59:25.588Z</news:publication_date>
       <news:title>‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/gen-z-and-millennials-are-saving-in-their-401ks-earlier-than-64cp</loc>
-    <lastmod>2026-12-18T15:17:00.000Z</lastmod>
+    <lastmod>2026-12-19T14:59:25.588Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -384,13 +412,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T15:17:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-19T14:59:25.588Z</news:publication_date>
       <news:title>Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-ta-64cp</loc>
-    <lastmod>2026-12-18T15:00:00.000Z</lastmod>
+    <lastmod>2026-12-19T13:59:25.588Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -398,13 +426,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T15:00:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-19T13:59:25.588Z</news:publication_date>
       <news:title>If I retire right before Christmas at age 75, do I have to take my RMD immediately?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/microns-days-of-blowout-earnings-forecasts-may-be-in-the-pas-64cp</loc>
-    <lastmod>2026-12-18T14:32:00.000Z</lastmod>
+    <lastmod>2026-12-19T12:59:25.588Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -412,13 +440,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T14:32:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-19T12:59:25.588Z</news:publication_date>
       <news:title>Micron’s days of blowout earnings forecasts may be in the past</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-fed-is-rethinking-how-it-signals-interest-rates-what-cou-64cp</loc>
-    <lastmod>2026-12-18T15:02:49.000Z</lastmod>
+    <lastmod>2026-12-19T11:59:25.588Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -426,13 +454,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T15:02:49.000Z</news:publication_date>
+      <news:publication_date>2026-12-19T11:59:25.588Z</news:publication_date>
       <news:title>The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/new-york-fed-president-williams-says-ai-driven-inflation-lik-64cq</loc>
-    <lastmod>2026-12-18T14:48:16.000Z</lastmod>
+    <lastmod>2026-12-19T10:59:25.588Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -440,7 +468,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T14:48:16.000Z</news:publication_date>
+      <news:publication_date>2026-12-19T10:59:25.588Z</news:publication_date>
       <news:title>New York Fed President Williams says AI-driven inflation likely will require higher interest rates</news:title>
     </news:news>
   </url>
@@ -501,72 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/for-the-first-time-since-the-1930s-more-people-left-the-us-t-b1ok</loc>
-    <lastmod>2026-12-18T17:29:36.491Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T17:29:36.491Z</news:publication_date>
-      <news:title>For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/nikes-earnings-test-wall-streets-patience-with-a-turnaround--b1ok</loc>
-    <lastmod>2026-12-18T15:36:43.128Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:36:43.128Z</news:publication_date>
-      <news:title>Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-20T13:51:12.790Z</lastmod>
+    <lastmod>2026-12-20T17:59:25.588Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

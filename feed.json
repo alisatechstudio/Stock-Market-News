@@ -13,6 +13,48 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/how-micron-morphed-into-one-of-americas-biggest-moneymakers--hn2c",
+      "url": "https://worldstocknews.online/article/how-micron-morphed-into-one-of-americas-biggest-moneymakers--hn2c",
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "content_text": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-20T15:01:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/can-stocks-pull-off-the-sort-of-christmas-miracle-we-havent--hn2c",
+      "url": "https://worldstocknews.online/article/can-stocks-pull-off-the-sort-of-christmas-miracle-we-havent--hn2c",
+      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+      "content_text": "All investors want for Christmas is to break even in December.",
+      "summary": "All investors want for Christmas is to break even in December.",
+      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-20T14:59:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/stocks-just-surged-out-of-correction-territory-why-thats-act-mfq4",
       "url": "https://worldstocknews.online/article/stocks-just-surged-out-of-correction-territory-why-thats-act-mfq4",
       "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
@@ -384,49 +426,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/this-app-gives-strangers-a-veto-over-your-impulse-buys-more--aefw",
-      "url": "https://worldstocknews.online/article/this-app-gives-strangers-a-veto-over-your-impulse-buys-more--aefw",
-      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-      "content_text": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
-      "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T18:25:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/my-best-friend-paused-paying-off-her-61000-in-student-loans--aefw",
-      "url": "https://worldstocknews.online/article/my-best-friend-paused-paying-off-her-61000-in-student-loans--aefw",
-      "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-      "content_text": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
-      "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T18:24:00.000Z",
-      "tags": [
-        "Macro Economy",
-        "^TNX",
-        "CL=F",
-        "GC=F"
       ],
       "authors": [
         {
