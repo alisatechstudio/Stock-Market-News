@@ -5,8 +5,17 @@
     <link>https://worldstocknews.online/</link>
     <description>Institutional-grade stock market coverage, Wall Street analysis, real-time macroeconomic reports, and cryptocurrency intelligence.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:47:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:31:13 GMT</lastBuildDate>
     <atom:link href="https://worldstocknews.online/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?</title>
+      <link>https://worldstocknews.online/article/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-q-cgoj</link>
+      <guid isPermaLink="true">https://worldstocknews.online/article/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-q-cgoj</guid>
+      <pubDate>Mon, 21 Dec 2026 04:11:00 GMT</pubDate>
+      <dc:creator>World Stock News Editorial Desk</dc:creator>
+      <description>OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.</description>
+      <category>Tech &amp; AI</category>
+    </item>
     <item>
       <title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</title>
       <link>https://worldstocknews.online/article/hourly-market-brief-mxwk2ggk</link>
@@ -132,15 +141,6 @@
       <dc:creator>World Stock News Editorial Desk</dc:creator>
       <description>High inflation, rising interest rates and AI anxiety pose obstacles to growth</description>
       <category>Tech &amp; AI</category>
-    </item>
-    <item>
-      <title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</title>
-      <link>https://worldstocknews.online/article/hourly-market-brief-mxu88ynu</link>
-      <guid isPermaLink="true">https://worldstocknews.online/article/hourly-market-brief-mxu88ynu</guid>
-      <pubDate>Sat, 19 Dec 2026 09:41:07 GMT</pubDate>
-      <dc:creator>World Stock News Editorial Desk</dc:creator>
-      <description>Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.</description>
-      <category>US Markets</category>
     </item>
   </channel>
 </rss>

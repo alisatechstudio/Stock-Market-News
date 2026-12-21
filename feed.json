@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-q-cgoj",
+      "url": "https://worldstocknews.online/article/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-q-cgoj",
+      "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+      "content_text": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+      "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-21T04:11:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/hourly-market-brief-mxwk2ggk",
       "url": "https://worldstocknews.online/article/hourly-market-brief-mxwk2ggk",
       "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
@@ -400,28 +422,6 @@
       "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
       "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
       "date_published": "2026-12-20T05:47:31.482Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-edcy",
-      "url": "https://worldstocknews.online/article/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-edcy",
-      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-      "content_text": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-      "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-20T04:47:31.482Z",
       "tags": [
         "Tech & AI",
         "NVDA",
