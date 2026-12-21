@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/hourly-market-brief-mxwk2ggk",
+      "url": "https://worldstocknews.online/article/hourly-market-brief-mxwk2ggk",
+      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
+      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-21T00:47:31.482Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "^NDX",
+        "NVDA",
+        "BTC-USD"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/hourly-market-brief-mxwc4kws",
       "url": "https://worldstocknews.online/article/hourly-market-brief-mxwc4kws",
       "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
@@ -313,7 +335,7 @@
       "content_text": "“I cannot get my head around spending.”",
       "summary": "“I cannot get my head around spending.”",
       "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-19T00:15:00.000Z",
+      "date_published": "2026-12-20T08:47:31.482Z",
       "tags": [
         "US Markets",
         "^GSPC",
@@ -333,7 +355,7 @@
       "content_text": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
       "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T23:32:00.000Z",
+      "date_published": "2026-12-20T07:47:31.482Z",
       "tags": [
         "Tech & AI",
         "NVDA",
@@ -355,7 +377,7 @@
       "content_text": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
       "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
       "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T23:12:00.000Z",
+      "date_published": "2026-12-20T06:47:31.482Z",
       "tags": [
         "Tech & AI",
         "NVDA",
@@ -377,7 +399,7 @@
       "content_text": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
       "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
       "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T22:01:00.000Z",
+      "date_published": "2026-12-20T05:47:31.482Z",
       "tags": [
         "Tech & AI",
         "NVDA",
@@ -399,29 +421,7 @@
       "content_text": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
       "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
       "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T21:47:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/us-soldier-convicted-of-wire-fraud-in-polymarket-bets-case-o-edcy",
-      "url": "https://worldstocknews.online/article/us-soldier-convicted-of-wire-fraud-in-polymarket-bets-case-o-edcy",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "content_text": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-18T23:35:23.000Z",
+      "date_published": "2026-12-20T04:47:31.482Z",
       "tags": [
         "Tech & AI",
         "NVDA",
