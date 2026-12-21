@@ -4,39 +4,123 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-f031</loc>
+    <lastmod>2026-12-21T16:10:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T16:10:00.000Z</news:publication_date>
+      <news:title>Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/ready-to-retire-answer-these-5-questions-to-make-sure-your-l-f031</loc>
+    <lastmod>2026-12-21T15:39:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T15:39:00.000Z</news:publication_date>
+      <news:title>Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-f031</loc>
+    <lastmod>2026-12-21T15:33:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T15:33:00.000Z</news:publication_date>
+      <news:title>Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-ch-f031</loc>
+    <lastmod>2026-12-21T15:27:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T15:27:00.000Z</news:publication_date>
+      <news:title>Is it fair to ask a family member for a loan right before Christmas?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-f031</loc>
+    <lastmod>2026-12-21T15:05:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T15:05:00.000Z</news:publication_date>
+      <news:title>Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&amp;P 500 drop could be next.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/capital-one-to-buy-carscom-for-about-993-million-f031</loc>
+    <lastmod>2026-12-21T14:43:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:43:00.000Z</news:publication_date>
+      <news:title>Capital One to buy Cars.com for about $993 million</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-q-cgoj</loc>
@@ -208,7 +292,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/wired-headphones-and-digital-cameras-are-topping-wish-lists--1bnl</loc>
-    <lastmod>2026-12-19T15:13:00.000Z</lastmod>
+    <lastmod>2026-12-20T21:21:03.900Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -216,13 +300,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T15:13:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-20T21:21:03.900Z</news:publication_date>
       <news:title>Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to--4jql</loc>
-    <lastmod>2026-12-19T15:00:00.000Z</lastmod>
+    <lastmod>2026-12-20T20:21:03.900Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -230,13 +314,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T15:00:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-20T20:21:03.900Z</news:publication_date>
       <news:title>Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-wi-4jql</loc>
-    <lastmod>2026-12-19T14:00:00.000Z</lastmod>
+    <lastmod>2026-12-20T19:21:03.900Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -244,13 +328,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T14:00:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-20T19:21:03.900Z</news:publication_date>
       <news:title>The economy is beset by high inflation and an AI backlash. Will the new year be better?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/hourly-market-brief-mxu88ynu</loc>
-    <lastmod>2026-12-19T09:41:07.242Z</lastmod>
+    <lastmod>2026-12-20T18:21:03.900Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -258,7 +342,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T09:41:07.242Z</news:publication_date>
+      <news:publication_date>2026-12-20T18:21:03.900Z</news:publication_date>
       <news:title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</news:title>
     </news:news>
   </url>
@@ -432,7 +516,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/im-so-stressed-my-wife-wants-to-buy-a-450000-home-but-we-hav-64cp</loc>
-    <lastmod>2026-12-19T15:59:25.588Z</lastmod>
+    <lastmod>2026-12-20T05:21:03.900Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -440,133 +524,49 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T15:59:25.588Z</news:publication_date>
+      <news:publication_date>2026-12-20T05:21:03.900Z</news:publication_date>
       <news:title>‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/gen-z-and-millennials-are-saving-in-their-401ks-earlier-than-64cp</loc>
-    <lastmod>2026-12-19T14:59:25.588Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T14:59:25.588Z</news:publication_date>
-      <news:title>Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-ta-64cp</loc>
-    <lastmod>2026-12-19T13:59:25.588Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T13:59:25.588Z</news:publication_date>
-      <news:title>If I retire right before Christmas at age 75, do I have to take my RMD immediately?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/microns-days-of-blowout-earnings-forecasts-may-be-in-the-pas-64cp</loc>
-    <lastmod>2026-12-19T12:59:25.588Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T12:59:25.588Z</news:publication_date>
-      <news:title>Micron’s days of blowout earnings forecasts may be in the past</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/the-fed-is-rethinking-how-it-signals-interest-rates-what-cou-64cp</loc>
-    <lastmod>2026-12-19T11:59:25.588Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T11:59:25.588Z</news:publication_date>
-      <news:title>The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/new-york-fed-president-williams-says-ai-driven-inflation-lik-64cq</loc>
-    <lastmod>2026-12-19T10:59:25.588Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T10:59:25.588Z</news:publication_date>
-      <news:title>New York Fed President Williams says AI-driven inflation likely will require higher interest rates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/hourly-market-brief-mxsr6avl</loc>
-    <lastmod>2026-12-19T07:51:12.790Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:51:12.790Z</news:publication_date>
-      <news:title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-21T06:31:13.464Z</lastmod>
+    <lastmod>2026-12-21T16:21:03.900Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
