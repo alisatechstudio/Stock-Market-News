@@ -4,39 +4,95 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/i-put-5000-in-a-529-plan-for-my-nephew-his-mother-then-adopt-dkim</loc>
+    <lastmod>2026-12-21T23:45:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:45:00.000Z</news:publication_date>
+      <news:title>I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-dkim</loc>
+    <lastmod>2026-12-21T23:25:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:25:00.000Z</news:publication_date>
+      <news:title>SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/the-price-of-risk-insurers-2027-outlook-amid-hurricanes-war--dkim</loc>
+    <lastmod>2026-12-22T01:14:14.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T01:14:14.000Z</news:publication_date>
+      <news:title>The price of risk: Insurers&apos; 2027 outlook amid hurricanes, war and El Niño</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/prediction-market-odds-of-lutnick-leaving-commerce-fall-afte-dkim</loc>
+    <lastmod>2026-12-22T00:27:47.327Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T00:27:47.327Z</news:publication_date>
+      <news:title>Prediction market odds of Lutnick leaving Commerce fall after Senate hearing</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/buy-now-pay-later-may-push-teens-to-overspend-heres-how-to-p-brtm</loc>
@@ -334,7 +390,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/jpmorgans-bankers-for-the-ultra-rich-are-getting-a-small-arm-4q7o</loc>
-    <lastmod>2026-12-19T23:29:36.491Z</lastmod>
+    <lastmod>2026-12-21T02:27:47.327Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -342,7 +398,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T23:29:36.491Z</news:publication_date>
+      <news:publication_date>2026-12-21T02:27:47.327Z</news:publication_date>
       <news:title>JPMorgan&apos;s bankers for the ultra rich are getting a small army of AI agents</news:title>
     </news:news>
   </url>
@@ -473,100 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valua-edcy</loc>
-    <lastmod>2026-12-20T06:47:31.482Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T06:47:31.482Z</news:publication_date>
-      <news:title>Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win--edcy</loc>
-    <lastmod>2026-12-20T05:47:31.482Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:47:31.482Z</news:publication_date>
-      <news:title>Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-edcy</loc>
-    <lastmod>2026-12-20T04:47:31.482Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T04:47:31.482Z</news:publication_date>
-      <news:title>How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/us-soldier-convicted-of-wire-fraud-in-polymarket-bets-case-o-edcy</loc>
-    <lastmod>2026-12-20T03:47:31.482Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T03:47:31.482Z</news:publication_date>
-      <news:title>U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-21T23:18:27.637Z</lastmod>
+    <lastmod>2026-12-22T04:27:47.327Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
