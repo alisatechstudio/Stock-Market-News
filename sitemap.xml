@@ -4,39 +4,95 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-qe4q</loc>
+    <lastmod>2026-12-23T11:19:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:19:00.000Z</news:publication_date>
+      <news:title>Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/excluding-fed-decision-days-the-sp-500-would-be-55-lower-and-qe4q</loc>
+    <lastmod>2026-12-23T11:16:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T11:16:00.000Z</news:publication_date>
+      <news:title>Excluding Fed decision days, the S&amp;P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worr-qe4q</loc>
+    <lastmod>2026-12-23T10:58:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:58:00.000Z</news:publication_date>
+      <news:title>SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/im-no-warren-buffett-i-just-sold-a-property-for-25-million-h-qe4q</loc>
+    <lastmod>2026-12-23T10:15:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T10:15:00.000Z</news:publication_date>
+      <news:title>‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-ju-b4z0</loc>
@@ -473,100 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-ch-f031</loc>
-    <lastmod>2026-12-21T15:27:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:27:00.000Z</news:publication_date>
-      <news:title>Is it fair to ask a family member for a loan right before Christmas?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-f031</loc>
-    <lastmod>2026-12-21T15:05:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:05:00.000Z</news:publication_date>
-      <news:title>Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&amp;P 500 drop could be next.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/capital-one-to-buy-carscom-for-about-993-million-f031</loc>
-    <lastmod>2026-12-21T14:43:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T14:43:00.000Z</news:publication_date>
-      <news:title>Capital One to buy Cars.com for about $993 million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-q-cgoj</loc>
-    <lastmod>2026-12-21T17:41:33.641Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:41:33.641Z</news:publication_date>
-      <news:title>OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-23T04:41:33.641Z</lastmod>
+    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
