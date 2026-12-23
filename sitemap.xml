@@ -4,39 +4,123 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-g-ew7i</loc>
+    <lastmod>2026-12-23T18:08:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:08:00.000Z</news:publication_date>
+      <news:title>As Trump signs farm bill into law, there’s a boost in it for grocery stocks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/how-ai-helped-us-plan-our-55th-anniversary-trip-to-italy-ew7j</loc>
+    <lastmod>2026-12-23T17:44:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:44:00.000Z</news:publication_date>
+      <news:title>How AI helped us plan our 55th anniversary trip to Italy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/why-history-gives-the-stock-market-a-741-chance-of-rising-ag-ew7j</loc>
+    <lastmod>2026-12-23T17:36:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:36:00.000Z</news:publication_date>
+      <news:title>Why history gives the stock market a 74.1% chance of rising again in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/jarring-new-forecast-shows-social-securitys-insolvency-arriv-ew7j</loc>
+    <lastmod>2026-12-23T17:17:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:17:00.000Z</news:publication_date>
+      <news:title>‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/software-engineers-are-having-an-identity-crisis-no-one-here-ew7j</loc>
+    <lastmod>2026-12-23T17:12:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T17:12:00.000Z</news:publication_date>
+      <news:title>Software engineers are having an identity crisis: ‘No one here is writing code anymore’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/capital-one-to-buy-carscom-for-about-993-million-ew7j</loc>
+    <lastmod>2026-12-21T21:05:55.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:05:55.000Z</news:publication_date>
+      <news:title>Capital One to buy Cars.com for about $993 million</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-qe4q</loc>
@@ -445,128 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-l-brtm</loc>
-    <lastmod>2026-12-21T21:30:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:30:00.000Z</news:publication_date>
-      <news:title>Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/christmas-tree-indicator-points-to-cautious-consumer-spendin-brtm</loc>
-    <lastmod>2026-12-21T21:47:30.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:47:30.000Z</news:publication_date>
-      <news:title>Christmas tree indicator points to cautious consumer spending</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/the-fed-is-rethinking-how-it-signals-interest-rates-what-cou-brtm</loc>
-    <lastmod>2026-12-21T16:18:27.637Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T16:18:27.637Z</news:publication_date>
-      <news:title>The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-f031</loc>
-    <lastmod>2026-12-21T16:10:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T16:10:00.000Z</news:publication_date>
-      <news:title>Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/ready-to-retire-answer-these-5-questions-to-make-sure-your-l-f031</loc>
-    <lastmod>2026-12-21T15:39:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:39:00.000Z</news:publication_date>
-      <news:title>Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-f031</loc>
-    <lastmod>2026-12-21T15:33:00.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:33:00.000Z</news:publication_date>
-      <news:title>Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-23T11:53:19.845Z</lastmod>
+    <lastmod>2026-12-23T18:16:17.848Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
