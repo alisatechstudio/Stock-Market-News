@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pit-s3aq",
+      "url": "https://worldstocknews.online/article/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pit-s3aq",
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "content_text": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+      "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-24T02:52:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/us-and-china-extend-trade-truce-by-six-months-as-tensions-mo-s345",
       "url": "https://worldstocknews.online/article/us-and-china-extend-trade-truce-by-six-months-as-tensions-mo-s345",
       "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
@@ -397,28 +419,6 @@
       "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
       "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
       "date_published": "2026-12-22T21:18:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my--7tkn",
-      "url": "https://worldstocknews.online/article/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my--7tkn",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "content_text": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-22T21:00:00.000Z",
       "tags": [
         "Tech & AI",
         "NVDA",
