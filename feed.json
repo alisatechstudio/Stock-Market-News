@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/hourly-market-brief-my2sp7sx",
+      "url": "https://worldstocknews.online/article/hourly-market-brief-my2sp7sx",
+      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
+      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-25T09:35:47.200Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "^NDX",
+        "NVDA",
+        "BTC-USD"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/im-the-secret-santa-for-an-unpopular-co-worker-do-i-buy-him--5hw8",
       "url": "https://worldstocknews.online/article/im-the-secret-santa-for-an-unpopular-co-worker-do-i-buy-him--5hw8",
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -402,26 +424,6 @@
       "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
       "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
       "date_published": "2026-12-24T02:31:31.291Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-g-ew7i",
-      "url": "https://worldstocknews.online/article/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-g-ew7i",
-      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-      "content_text": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today.",
-      "summary": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-23T18:08:00.000Z",
       "tags": [
         "US Markets",
         "^GSPC",
