@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my--o75r",
+      "url": "https://worldstocknews.online/article/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my--o75r",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "content_text": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-25T20:30:00.000Z",
+      "tags": [
+        "Tech & AI",
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "QQQ"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/johnny-depps-property-portfolio-from-la-and-the-bahamas-to-a-d294",
       "url": "https://worldstocknews.online/article/johnny-depps-property-portfolio-from-la-and-the-bahamas-to-a-d294",
       "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
@@ -406,28 +428,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-g-s345",
-      "url": "https://worldstocknews.online/article/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-g-s345",
-      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "content_text": "The artificial-intelligence company has returned to a $2 trillion valuation",
-      "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-23T21:44:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
       ],
       "authors": [
         {
