@@ -4,39 +4,53 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/im-the-secret-santa-for-an-unpopular-co-worker-do-i-buy-him--5hw8</loc>
+    <lastmod>2026-12-24T22:15:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T22:15:00.000Z</news:publication_date>
+      <news:title>I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/is-the-stock-market-open-on-christmas-will-the-post-office-d-d7o9</loc>
@@ -432,7 +446,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-ju-b4z0</loc>
-    <lastmod>2026-12-23T00:30:00.000Z</lastmod>
+    <lastmod>2026-12-23T20:48:32.475Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -440,13 +454,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T00:30:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-23T20:48:32.475Z</news:publication_date>
       <news:title>I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgag-b4z1</loc>
-    <lastmod>2026-12-23T00:16:00.000Z</lastmod>
+    <lastmod>2026-12-23T19:48:32.475Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -454,13 +468,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T00:16:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-23T19:48:32.475Z</news:publication_date>
       <news:title>My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-daughter-39-earns-115000-lives-rent-free-and-has-30000-fo-b4z1</loc>
-    <lastmod>2026-12-23T00:01:00.000Z</lastmod>
+    <lastmod>2026-12-23T18:48:32.475Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -468,7 +482,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T00:01:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-23T18:48:32.475Z</news:publication_date>
       <news:title>My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?</news:title>
     </news:news>
   </url>
@@ -515,58 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/the-house-feels-hostile-as-we-age-we-spent-35000-making-our--0m9w</loc>
-    <lastmod>2026-12-23T11:14:36.365Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T11:14:36.365Z</news:publication_date>
-      <news:title>‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-24T22:14:36.365Z</lastmod>
+    <lastmod>2026-12-25T02:48:32.475Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
