@@ -13,6 +13,26 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/my-daughter-39-earns-115000-lives-rent-free-and-has-30000-fo-gsuf",
+      "url": "https://worldstocknews.online/article/my-daughter-39-earns-115000-lives-rent-free-and-has-30000-fo-gsuf",
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "content_text": "“Her employer does not offer any retirement plan.”",
+      "summary": "“Her employer does not offer any retirement plan.”",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-25T20:12:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/hourly-market-brief-my3rl5ur",
       "url": "https://worldstocknews.online/article/hourly-market-brief-my3rl5ur",
       "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
@@ -379,7 +399,7 @@
       "content_text": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-24T06:59:07.465Z",
+      "date_published": "2026-12-25T12:52:56.255Z",
       "tags": [
         "Tech & AI",
         "NVDA",
@@ -401,29 +421,7 @@
       "content_text": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
       "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
       "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-24T02:52:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/us-and-china-extend-trade-truce-by-six-months-as-tensions-mo-s345",
-      "url": "https://worldstocknews.online/article/us-and-china-extend-trade-truce-by-six-months-as-tensions-mo-s345",
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "content_text": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-25T05:52:24.603Z",
+      "date_published": "2026-12-25T11:52:56.255Z",
       "tags": [
         "Tech & AI",
         "NVDA",
