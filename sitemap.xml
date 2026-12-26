@@ -4,39 +4,81 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/it-pays-to-book-your-spring-break-flight-now-yes-during-the--mwx6</loc>
+    <lastmod>2026-12-26T18:38:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:38:00.000Z</news:publication_date>
+      <news:title>It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgag-mwx7</loc>
+    <lastmod>2026-12-26T18:30:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:30:00.000Z</news:publication_date>
+      <news:title>My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/im-so-stressed-my-wife-wants-to-buy-a-450000-home-but-we-hav-mwx7</loc>
+    <lastmod>2026-12-26T18:12:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:12:00.000Z</news:publication_date>
+      <news:title>‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymor-mjq7</loc>
@@ -208,7 +250,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-a-95uk</loc>
-    <lastmod>2026-12-24T16:55:00.000Z</lastmod>
+    <lastmod>2026-12-26T03:09:32.281Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -216,13 +258,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T16:55:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-26T03:09:32.281Z</news:publication_date>
       <news:title>An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-ch-95uk</loc>
-    <lastmod>2026-12-24T16:46:00.000Z</lastmod>
+    <lastmod>2026-12-26T02:09:32.281Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -230,13 +272,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T16:46:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-26T02:09:32.281Z</news:publication_date>
       <news:title>Is it fair to ask a family member for a loan right before Christmas?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/cyberattacks-are-driving-the-next-big-ai-trade-95uk</loc>
-    <lastmod>2026-12-24T16:45:00.000Z</lastmod>
+    <lastmod>2026-12-26T01:09:32.281Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -244,13 +286,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T16:45:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-26T01:09:32.281Z</news:publication_date>
       <news:title>Cyberattacks are driving the next big AI trade</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/weaponized-ai-makes-cybersecurity-my-top-play-in-2027-says-e-95uk</loc>
-    <lastmod>2026-12-24T16:34:28.000Z</lastmod>
+    <lastmod>2026-12-26T00:09:32.281Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -258,7 +300,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T16:34:28.000Z</news:publication_date>
+      <news:publication_date>2026-12-26T00:09:32.281Z</news:publication_date>
       <news:title>Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann</news:title>
     </news:news>
   </url>
@@ -474,7 +516,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/software-engineers-are-having-an-identity-crisis-no-one-here-ew7j</loc>
-    <lastmod>2026-12-24T18:42:49.909Z</lastmod>
+    <lastmod>2026-12-25T08:09:32.281Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -482,91 +524,49 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T18:42:49.909Z</news:publication_date>
+      <news:publication_date>2026-12-25T08:09:32.281Z</news:publication_date>
       <news:title>Software engineers are having an identity crisis: ‘No one here is writing code anymore’</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/capital-one-to-buy-carscom-for-about-993-million-ew7j</loc>
-    <lastmod>2026-12-25T05:29:18.994Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:29:18.994Z</news:publication_date>
-      <news:title>Capital One to buy Cars.com for about $993 million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-qe4q</loc>
-    <lastmod>2026-12-25T04:29:18.994Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T04:29:18.994Z</news:publication_date>
-      <news:title>Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/excluding-fed-decision-days-the-sp-500-would-be-55-lower-and-qe4q</loc>
-    <lastmod>2026-12-25T03:29:18.994Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:29:18.994Z</news:publication_date>
-      <news:title>Excluding Fed decision days, the S&amp;P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-26T14:29:18.994Z</lastmod>
+    <lastmod>2026-12-26T19:09:32.281Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
