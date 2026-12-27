@@ -4,39 +4,81 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/well-never-run-out-of-money-my-husband-and-i-are-retired-wit-sr70</loc>
+    <lastmod>2026-12-27T16:25:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:25:00.000Z</news:publication_date>
+      <news:title>‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/why-history-gives-the-stock-market-a-741-chance-of-rising-ag-sr70</loc>
+    <lastmod>2026-12-27T15:25:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:25:00.000Z</news:publication_date>
+      <news:title>Why history gives the stock market a 74.1% chance of rising again in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-sr70</loc>
+    <lastmod>2026-12-27T14:00:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:00:00.000Z</news:publication_date>
+      <news:title>Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/im-no-warren-buffett-i-just-sold-a-property-for-25-million-h-pgd3</loc>
@@ -236,7 +278,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/johnny-depps-property-portfolio-from-la-and-the-bahamas-to-a-d294</loc>
-    <lastmod>2026-12-25T10:05:00.000Z</lastmod>
+    <lastmod>2026-12-26T22:41:46.916Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -244,7 +286,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T10:05:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-26T22:41:46.916Z</news:publication_date>
       <news:title>Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate</news:title>
     </news:news>
   </url>
@@ -446,7 +488,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/prediction-market-odds-of-lutnick-leaving-commerce-fall-afte-8jcx</loc>
-    <lastmod>2026-12-25T12:52:56.255Z</lastmod>
+    <lastmod>2026-12-26T07:41:46.916Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -454,13 +496,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T12:52:56.255Z</news:publication_date>
+      <news:publication_date>2026-12-26T07:41:46.916Z</news:publication_date>
       <news:title>Prediction market odds of Lutnick leaving Commerce fall after Senate hearing</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pit-s3aq</loc>
-    <lastmod>2026-12-25T11:52:56.255Z</lastmod>
+    <lastmod>2026-12-26T06:41:46.916Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -468,7 +510,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T11:52:56.255Z</news:publication_date>
+      <news:publication_date>2026-12-26T06:41:46.916Z</news:publication_date>
       <news:title>AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails</news:title>
     </news:news>
   </url>
@@ -487,86 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-ne-s345</loc>
-    <lastmod>2026-12-26T00:39:18.962Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T00:39:18.962Z</news:publication_date>
-      <news:title>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-g-s345</loc>
-    <lastmod>2026-12-25T23:39:18.962Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T23:39:18.962Z</news:publication_date>
-      <news:title>Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/christmas-tree-indicator-points-to-cautious-consumer-spendin-s345</loc>
-    <lastmod>2026-12-25T22:39:18.962Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T22:39:18.962Z</news:publication_date>
-      <news:title>Christmas tree indicator points to cautious consumer spending</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
+    <lastmod>2026-12-27T16:41:46.916Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
