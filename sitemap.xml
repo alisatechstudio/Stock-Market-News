@@ -4,39 +4,53 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/im-no-warren-buffett-i-just-sold-a-property-for-25-million-h-pgd3</loc>
+    <lastmod>2026-12-27T06:27:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:27:00.000Z</news:publication_date>
+      <news:title>‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/hourly-market-brief-my59bvq2</loc>
@@ -236,7 +250,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/hourly-market-brief-my2sp7sx</loc>
-    <lastmod>2026-12-25T09:35:47.200Z</lastmod>
+    <lastmod>2026-12-26T17:39:18.962Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -244,7 +258,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T09:35:47.200Z</news:publication_date>
+      <news:publication_date>2026-12-26T17:39:18.962Z</news:publication_date>
       <news:title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</news:title>
     </news:news>
   </url>
@@ -460,7 +474,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/us-and-china-extend-trade-truce-by-six-months-as-tensions-mo-s345</loc>
-    <lastmod>2026-12-25T05:52:24.603Z</lastmod>
+    <lastmod>2026-12-26T01:39:18.962Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -468,13 +482,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T05:52:24.603Z</news:publication_date>
+      <news:publication_date>2026-12-26T01:39:18.962Z</news:publication_date>
       <news:title>U.S. and China extend trade truce by six months as tensions mount over chip-export bill</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/my-wife-thinks-id-be-foolish-to-give-him-money-my-brother-ne-s345</loc>
-    <lastmod>2026-12-25T04:52:24.603Z</lastmod>
+    <lastmod>2026-12-26T00:39:18.962Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -482,13 +496,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T04:52:24.603Z</news:publication_date>
+      <news:publication_date>2026-12-26T00:39:18.962Z</news:publication_date>
       <news:title>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-g-s345</loc>
-    <lastmod>2026-12-25T03:52:24.603Z</lastmod>
+    <lastmod>2026-12-25T23:39:18.962Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -496,13 +510,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T03:52:24.603Z</news:publication_date>
+      <news:publication_date>2026-12-25T23:39:18.962Z</news:publication_date>
       <news:title>Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/christmas-tree-indicator-points-to-cautious-consumer-spendin-s345</loc>
-    <lastmod>2026-12-25T07:52:56.255Z</lastmod>
+    <lastmod>2026-12-25T22:39:18.962Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -510,63 +524,49 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-25T07:52:56.255Z</news:publication_date>
+      <news:publication_date>2026-12-25T22:39:18.962Z</news:publication_date>
       <news:title>Christmas tree indicator points to cautious consumer spending</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-g-ew7i</loc>
-    <lastmod>2026-12-25T13:09:43.410Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T13:09:43.410Z</news:publication_date>
-      <news:title>As Trump signs farm bill into law, there’s a boost in it for grocery stocks</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-27T02:56:51.089Z</lastmod>
+    <lastmod>2026-12-27T09:39:18.962Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
