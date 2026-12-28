@@ -13,6 +13,47 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-l-707s",
+      "url": "https://worldstocknews.online/article/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-l-707s",
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "content_text": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-28T00:15:00.000Z",
+      "tags": [
+        "Macro Economy",
+        "^TNX",
+        "CL=F",
+        "GC=F"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
+      "id": "https://worldstocknews.online/article/ready-to-retire-answer-these-5-questions-to-make-sure-your-l-707s",
+      "url": "https://worldstocknews.online/article/ready-to-retire-answer-these-5-questions-to-make-sure-your-l-707s",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "content_text": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-27T22:56:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyw-bsnn",
       "url": "https://worldstocknews.online/article/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyw-bsnn",
       "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
@@ -376,50 +417,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/hourly-market-brief-my3rl5ur",
-      "url": "https://worldstocknews.online/article/hourly-market-brief-my3rl5ur",
-      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
-      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
-      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-26T01:52:24.603Z",
-      "tags": [
-        "US Markets",
-        "^GSPC",
-        "^NDX",
-        "NVDA",
-        "BTC-USD"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my--o75r",
-      "url": "https://worldstocknews.online/article/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my--o75r",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "content_text": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-27T01:08:31.833Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
       ],
       "authors": [
         {
