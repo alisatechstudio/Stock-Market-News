@@ -4,39 +4,123 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/the-years-most-popular-moneyist-letter-came-from-a-walmart-w-k1z1</loc>
+    <lastmod>2026-12-29T01:30:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:30:00.000Z</news:publication_date>
+      <news:title>The year’s most popular Moneyist letter came from a Walmart worker in his 70s</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/sound-smart-this-holiday-season-with-these-conversation-star-k1z2</loc>
+    <lastmod>2026-12-29T00:50:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:50:00.000Z</news:publication_date>
+      <news:title>Sound smart this holiday season with these conversation starters around AI, wealth and more</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-k1z2</loc>
+    <lastmod>2026-12-28T20:59:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:59:00.000Z</news:publication_date>
+      <news:title>Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/natural-gas-prices-tumble-on-mild-weather-outlook-as-cuba-sh-k1z2</loc>
+    <lastmod>2026-12-28T20:55:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:55:00.000Z</news:publication_date>
+      <news:title>Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/weaponized-ai-makes-cybersecurity-my-top-play-in-2027-says-e-k1z2</loc>
+    <lastmod>2026-12-28T21:38:32.989Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:38:32.989Z</news:publication_date>
+      <news:title>Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/the-price-of-risk-insurers-2027-outlook-amid-hurricanes-war--k1z2</loc>
+    <lastmod>2026-12-28T20:38:32.989Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T20:38:32.989Z</news:publication_date>
+      <news:title>The price of risk: Insurers&apos; 2027 outlook amid hurricanes, war and El Niño</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/medicare-advantage-to-cut-back-on-drugstore-freebies-from-ba-8rem</loc>
@@ -278,7 +362,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-house-feels-hostile-as-we-age-we-spent-35000-making-our--7so8</loc>
-    <lastmod>2026-12-26T19:58:00.000Z</lastmod>
+    <lastmod>2026-12-28T02:38:32.989Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -286,7 +370,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T19:58:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-28T02:38:32.989Z</news:publication_date>
       <news:title>‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement</news:title>
     </news:news>
   </url>
@@ -306,7 +390,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/capital-one-to-buy-carscom-for-about-993-million-7so8</loc>
-    <lastmod>2026-12-26T20:09:43.410Z</lastmod>
+    <lastmod>2026-12-28T00:38:32.989Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -314,7 +398,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T20:09:43.410Z</news:publication_date>
+      <news:publication_date>2026-12-28T00:38:32.989Z</news:publication_date>
       <news:title>Capital One to buy Cars.com for about $993 million</news:title>
     </news:news>
   </url>
@@ -432,7 +516,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my--o75r</loc>
-    <lastmod>2026-12-27T01:08:31.833Z</lastmod>
+    <lastmod>2026-12-27T15:38:32.989Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -440,133 +524,49 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T01:08:31.833Z</news:publication_date>
+      <news:publication_date>2026-12-27T15:38:32.989Z</news:publication_date>
       <news:title>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/johnny-depps-property-portfolio-from-la-and-the-bahamas-to-a-d294</loc>
-    <lastmod>2026-12-26T22:41:46.916Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T22:41:46.916Z</news:publication_date>
-      <news:title>Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/hourly-market-brief-my2sp7sx</loc>
-    <lastmod>2026-12-27T12:29:51.718Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:29:51.718Z</news:publication_date>
-      <news:title>Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/im-the-secret-santa-for-an-unpopular-co-worker-do-i-buy-him--5hw8</loc>
-    <lastmod>2026-12-27T06:54:25.815Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T06:54:25.815Z</news:publication_date>
-      <news:title>I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/is-the-stock-market-open-on-christmas-will-the-post-office-d-d7o9</loc>
-    <lastmod>2026-12-27T05:54:25.815Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T05:54:25.815Z</news:publication_date>
-      <news:title>Is the stock market open on Christmas? Will the post office deliver mail?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/i-put-5000-in-a-529-plan-for-my-nephew-his-mother-then-adopt-d7oa</loc>
-    <lastmod>2026-12-27T04:54:25.815Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:54:25.815Z</news:publication_date>
-      <news:title>I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/the-most-popular-moneyist-column-of-2026-came-from-a-man-in--d7oa</loc>
-    <lastmod>2026-12-27T03:54:25.815Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:54:25.815Z</news:publication_date>
-      <news:title>The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-28T19:29:51.718Z</lastmod>
+    <lastmod>2026-12-29T02:38:32.989Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
