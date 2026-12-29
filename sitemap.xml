@@ -4,39 +4,81 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://worldstocknews.online/</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/us-markets</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/tech-ai</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/macro-economy</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/crypto</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/category/earnings</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/my-late-brother-left-70-of-his-estate-to-his-favorite-charit-9amb</loc>
+    <lastmod>2026-12-29T23:40:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:40:00.000Z</news:publication_date>
+      <news:title>My late brother left 70% of his estate to his favorite charities. How can I undo this?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/ais-top-ceos-to-face-off-with-new-democratic-led-congress-wh-9amc</loc>
+    <lastmod>2026-12-29T23:11:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:11:00.000Z</news:publication_date>
+      <news:title>AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldstocknews.online/article/dow-and-sp-500-see-their-first-death-crosses-since-april-202-9amc</loc>
+    <lastmod>2026-12-29T21:12:00.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>World Stock News Financial Wire</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T21:12:00.000Z</news:publication_date>
+      <news:title>Dow and S&amp;P 500 see their first ‘death crosses’ since April 2025</news:title>
+    </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/what-if-theres-no-santa-claus-rally-again-this-year-why-inve-750i</loc>
@@ -348,7 +390,7 @@
   </url>
   <url>
     <loc>https://worldstocknews.online/article/ready-to-retire-answer-these-5-questions-to-make-sure-your-l-707s</loc>
-    <lastmod>2026-12-27T22:56:00.000Z</lastmod>
+    <lastmod>2026-12-28T21:57:53.452Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -356,13 +398,13 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T22:56:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-28T21:57:53.452Z</news:publication_date>
       <news:title>Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://worldstocknews.online/article/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyw-bsnn</loc>
-    <lastmod>2026-12-27T18:29:00.000Z</lastmod>
+    <lastmod>2026-12-28T20:57:53.452Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <news:news>
@@ -370,7 +412,7 @@
         <news:name>World Stock News Financial Wire</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T18:29:00.000Z</news:publication_date>
+      <news:publication_date>2026-12-28T20:57:53.452Z</news:publication_date>
       <news:title>The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.</news:title>
     </news:news>
   </url>
@@ -487,86 +529,44 @@
     </news:news>
   </url>
   <url>
-    <loc>https://worldstocknews.online/article/i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-ju-7so8</loc>
-    <lastmod>2026-12-28T00:29:51.718Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:29:51.718Z</news:publication_date>
-      <news:title>I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/capital-one-to-buy-carscom-for-about-993-million-7so8</loc>
-    <lastmod>2026-12-28T00:38:32.989Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:38:32.989Z</news:publication_date>
-      <news:title>Capital One to buy Cars.com for about $993 million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldstocknews.online/article/it-pays-to-book-your-spring-break-flight-now-yes-during-the--mwx6</loc>
-    <lastmod>2026-12-27T22:29:51.718Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>World Stock News Financial Wire</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T22:29:51.718Z</news:publication_date>
-      <news:title>It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://worldstocknews.online/about</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/contact</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/privacy-policy</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/terms</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.xml</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/feed.json</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldstocknews.online/llms.txt</loc>
-    <lastmod>2026-12-29T18:20:17.511Z</lastmod>
+    <lastmod>2026-12-29T23:57:53.452Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
