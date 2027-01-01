@@ -13,6 +13,26 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/the-years-most-popular-moneyist-letter-came-from-a-walmart-w-2jan",
+      "url": "https://worldstocknews.online/article/the-years-most-popular-moneyist-letter-came-from-a-walmart-w-2jan",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "content_text": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2026-12-31T23:31:00.000Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "SPY"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/social-securitys-future-dolly-partons-estate-and-college-kid-2ttm",
       "url": "https://worldstocknews.online/article/social-securitys-future-dolly-partons-estate-and-college-kid-2ttm",
       "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
@@ -403,28 +423,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/palantir-deepens-us-defense-ties-with-pentagon-ai-revenue-se-biw0",
-      "url": "https://worldstocknews.online/article/palantir-deepens-us-defense-ties-with-pentagon-ai-revenue-se-biw0",
-      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-      "content_text": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
-      "summary": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
-      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-30T20:11:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
       ],
       "authors": [
         {
