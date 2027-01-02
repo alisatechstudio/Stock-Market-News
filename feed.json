@@ -13,6 +13,28 @@
   ],
   "items": [
     {
+      "id": "https://worldstocknews.online/article/hourly-market-brief-mydobt3b",
+      "url": "https://worldstocknews.online/article/hourly-market-brief-mydobt3b",
+      "title": "Hourly Market Pulse: Global Indices Trade With Steady Breadth as Volume Accelerates",
+      "content_text": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "summary": "Mid-day institutional trading patterns reflect disciplined risk management and rotational inflows into cyclical leaders and technology infrastructure.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      "date_published": "2027-01-02T00:18:51.144Z",
+      "tags": [
+        "US Markets",
+        "^GSPC",
+        "^NDX",
+        "NVDA",
+        "BTC-USD"
+      ],
+      "authors": [
+        {
+          "name": "World Stock News Editorial Desk",
+          "avatar": "/assets/logo.png"
+        }
+      ]
+    },
+    {
       "id": "https://worldstocknews.online/article/6-stocks-that-look-attractive-because-they-are-beaten-down-b-2zd0",
       "url": "https://worldstocknews.online/article/6-stocks-that-look-attractive-because-they-are-beaten-down-b-2zd0",
       "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
@@ -397,28 +419,6 @@
         "US Markets",
         "^GSPC",
         "SPY"
-      ],
-      "authors": [
-        {
-          "name": "World Stock News Editorial Desk",
-          "avatar": "/assets/logo.png"
-        }
-      ]
-    },
-    {
-      "id": "https://worldstocknews.online/article/my-husband-62-wants-to-retire-and-visit-japan-is-it-selfish--tsku",
-      "url": "https://worldstocknews.online/article/my-husband-62-wants-to-retire-and-visit-japan-is-it-selfish--tsku",
-      "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
-      "content_text": "“I don’t like the idea of him being retired while I’m still working.”",
-      "summary": "“I don’t like the idea of him being retired while I’m still working.”",
-      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1200&q=80",
-      "date_published": "2026-12-31T01:45:00.000Z",
-      "tags": [
-        "Tech & AI",
-        "NVDA",
-        "AAPL",
-        "MSFT",
-        "QQQ"
       ],
       "authors": [
         {
